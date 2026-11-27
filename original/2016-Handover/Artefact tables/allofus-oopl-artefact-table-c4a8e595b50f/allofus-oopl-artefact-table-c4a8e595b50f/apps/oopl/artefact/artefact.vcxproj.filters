@@ -1,0 +1,663 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="4.0" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <ItemGroup>
+    <ClCompile Include="src\main.cpp">
+      <Filter>src</Filter>
+    </ClCompile>
+    <ClCompile Include="src\App.cpp">
+      <Filter>src</Filter>
+    </ClCompile>
+    <ClCompile Include="..\..\..\addons\ofxTextSuite\src\ofxTextBlock.cpp">
+      <Filter>addons\textSuite</Filter>
+    </ClCompile>
+    <ClCompile Include="..\..\..\addons\ofxTween\src\Easings\ofxEasing.cpp">
+      <Filter>addons\tween</Filter>
+    </ClCompile>
+    <ClCompile Include="..\..\..\addons\ofxTween\src\Easings\ofxEasingBack.cpp">
+      <Filter>addons\tween</Filter>
+    </ClCompile>
+    <ClCompile Include="..\..\..\addons\ofxTween\src\Easings\ofxEasingBounce.cpp">
+      <Filter>addons\tween</Filter>
+    </ClCompile>
+    <ClCompile Include="..\..\..\addons\ofxTween\src\Easings\ofxEasingCirc.cpp">
+      <Filter>addons\tween</Filter>
+    </ClCompile>
+    <ClCompile Include="..\..\..\addons\ofxTween\src\Easings\ofxEasingCubic.cpp">
+      <Filter>addons\tween</Filter>
+    </ClCompile>
+    <ClCompile Include="..\..\..\addons\ofxTween\src\Easings\ofxEasingElastic.cpp">
+      <Filter>addons\tween</Filter>
+    </ClCompile>
+    <ClCompile Include="..\..\..\addons\ofxTween\src\Easings\ofxEasingExpo.cpp">
+      <Filter>addons\tween</Filter>
+    </ClCompile>
+    <ClCompile Include="..\..\..\addons\ofxTween\src\Easings\ofxEasingLinear.cpp">
+      <Filter>addons\tween</Filter>
+    </ClCompile>
+    <ClCompile Include="..\..\..\addons\ofxTween\src\Easings\ofxEasingQuad.cpp">
+      <Filter>addons\tween</Filter>
+    </ClCompile>
+    <ClCompile Include="..\..\..\addons\ofxTween\src\Easings\ofxEasingQuart.cpp">
+      <Filter>addons\tween</Filter>
+    </ClCompile>
+    <ClCompile Include="..\..\..\addons\ofxTween\src\Easings\ofxEasingQuint.cpp">
+      <Filter>addons\tween</Filter>
+    </ClCompile>
+    <ClCompile Include="..\..\..\addons\ofxTween\src\Easings\ofxEasingSine.cpp">
+      <Filter>addons\tween</Filter>
+    </ClCompile>
+    <ClCompile Include="..\..\..\addons\ofxTween\src\ofxTween.cpp">
+      <Filter>addons\tween</Filter>
+    </ClCompile>
+    <ClCompile Include="..\..\..\addons\ofxXmlSettings\libs\tinyxml.cpp">
+      <Filter>addons\xmlSettings</Filter>
+    </ClCompile>
+    <ClCompile Include="..\..\..\addons\ofxXmlSettings\libs\tinyxmlerror.cpp">
+      <Filter>addons\xmlSettings</Filter>
+    </ClCompile>
+    <ClCompile Include="..\..\..\addons\ofxXmlSettings\libs\tinyxmlparser.cpp">
+      <Filter>addons\xmlSettings</Filter>
+    </ClCompile>
+    <ClCompile Include="..\..\..\addons\ofxXmlSettings\src\ofxXmlSettings.cpp">
+      <Filter>addons\xmlSettings</Filter>
+    </ClCompile>
+    <ClCompile Include="src\Fonts.cpp">
+      <Filter>src\content\assets</Filter>
+    </ClCompile>
+    <ClCompile Include="src\Ribbon.cpp">
+      <Filter>src\render\ribbons</Filter>
+    </ClCompile>
+    <ClCompile Include="src\ContentModel.cpp">
+      <Filter>src\content</Filter>
+    </ClCompile>
+    <ClCompile Include="src\LayoutEvent.cpp">
+      <Filter>src\events</Filter>
+    </ClCompile>
+    <ClCompile Include="src\RibbonEvent.cpp">
+      <Filter>src\events</Filter>
+    </ClCompile>
+    <ClCompile Include="src\RibbonManager.cpp">
+      <Filter>src\render\ribbons</Filter>
+    </ClCompile>
+    <ClCompile Include="src\Slide.cpp">
+      <Filter>src\render\slideshow\slide</Filter>
+    </ClCompile>
+    <ClCompile Include="src\SlideShow.cpp">
+      <Filter>src\render\slideshow</Filter>
+    </ClCompile>
+    <ClCompile Include="src\SlideShowEvent.cpp">
+      <Filter>src\events</Filter>
+    </ClCompile>
+    <ClCompile Include="src\SlideShowManager.cpp">
+      <Filter>src\render\slideshow</Filter>
+    </ClCompile>
+    <ClCompile Include="src\UI.cpp">
+      <Filter>src\render\ui</Filter>
+    </ClCompile>
+    <ClCompile Include="..\..\..\addons\ofxMSAInteractiveObject\src\ofxMSAInteractiveObject.cpp">
+      <Filter>addons\msa</Filter>
+    </ClCompile>
+    <ClCompile Include="..\..\..\addons\aou\interactiveObject\baseObject\BaseObject.cpp">
+      <Filter>addons\aou\interactiveobject</Filter>
+    </ClCompile>
+    <ClCompile Include="..\..\..\addons\aou\display\FlashMessage.cpp">
+      <Filter>addons\aou\display\message</Filter>
+    </ClCompile>
+    <ClCompile Include="..\..\..\addons\aou\display\ImageButton.cpp">
+      <Filter>addons\aou\display\button</Filter>
+    </ClCompile>
+    <ClCompile Include="..\..\..\addons\aou\utils\image\ImageList.cpp">
+      <Filter>addons\aou\utils</Filter>
+    </ClCompile>
+    <ClCompile Include="..\..\..\addons\aou\interactiveObject\InteractiveObject.cpp">
+      <Filter>addons\aou\interactiveobject</Filter>
+    </ClCompile>
+    <ClCompile Include="..\..\..\addons\aou\utils\timer\SimpleTimerEvent.cpp">
+      <Filter>addons\aou\utils</Filter>
+    </ClCompile>
+    <ClCompile Include="..\..\..\addons\aou\utils\singleton\Singleton.cpp">
+      <Filter>addons\aou\utils</Filter>
+    </ClCompile>
+    <ClCompile Include="..\..\..\addons\aou\display\UIElement.cpp">
+      <Filter>addons\aou\display</Filter>
+    </ClCompile>
+    <ClCompile Include="..\..\..\addons\aou\display\UIElementEvent.cpp">
+      <Filter>addons\aou\display</Filter>
+    </ClCompile>
+    <ClCompile Include="..\..\..\addons\ofxFTGL\src\ofxFTGLFont.cpp">
+      <Filter>addons\ofxFTGL\src</Filter>
+    </ClCompile>
+    <ClCompile Include="..\..\..\addons\ofxFTGL\src\ofxFTGLSimpleLayout.cpp">
+      <Filter>addons\ofxFTGL\src</Filter>
+    </ClCompile>
+    <ClCompile Include="src\AppRenderer.cpp">
+      <Filter>src\render\app</Filter>
+    </ClCompile>
+    <ClCompile Include="src\VideoPlayer.cpp">
+      <Filter>src\render\media</Filter>
+    </ClCompile>
+    <ClCompile Include="src\MediaPlayer.cpp">
+      <Filter>src\render\media</Filter>
+    </ClCompile>
+    <ClCompile Include="src\AudioPlayer.cpp">
+      <Filter>src\render\media</Filter>
+    </ClCompile>
+    <ClCompile Include="src\ContentsSlide.cpp">
+      <Filter>src\render\slideshow\contents</Filter>
+    </ClCompile>
+    <ClCompile Include="src\ImageBlock.cpp">
+      <Filter>src\render\slideshow\atomic</Filter>
+    </ClCompile>
+    <ClCompile Include="src\TextBlock.cpp">
+      <Filter>src\render\slideshow\atomic</Filter>
+    </ClCompile>
+    <ClCompile Include="src\ChapterButton.cpp">
+      <Filter>src\render\slideshow\contents</Filter>
+    </ClCompile>
+    <ClCompile Include="..\..\..\addons\ofxArgs\src\ofxArgs.cpp">
+      <Filter>addons\ofxArgs</Filter>
+    </ClCompile>
+    <ClCompile Include="src\MediaOverlay.cpp">
+      <Filter>src\render\slideshow\atomic</Filter>
+    </ClCompile>
+    <ClCompile Include="..\..\..\addons\aou\utils\timer\SimpleTimer.cpp">
+      <Filter>addons\aou\utils</Filter>
+    </ClCompile>
+    <ClCompile Include="..\..\..\addons\ofxUI\src\ofxUIPageManager.cpp">
+      <Filter>addons\ui</Filter>
+    </ClCompile>
+    <ClCompile Include="src\AppRenderConf.cpp">
+      <Filter>src\render\app</Filter>
+    </ClCompile>
+  </ItemGroup>
+  <ItemGroup>
+    <Filter Include="src">
+      <UniqueIdentifier>{d8376475-7454-4a24-b08a-aac121d3ad6f}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="addons">
+      <UniqueIdentifier>{1d879e22-2a35-4ce1-b84b-f88639890c25}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="addons\aou">
+      <UniqueIdentifier>{30c2488a-3309-4d9f-8985-88b526a2d7e3}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="addons\textSuite">
+      <UniqueIdentifier>{032c43f5-8f43-4ea0-8455-2ec3662d61d5}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="addons\tween">
+      <UniqueIdentifier>{c07627ae-675f-4d03-9a60-c4450f90c75c}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="addons\ui">
+      <UniqueIdentifier>{a6ecda34-8678-46d3-84c6-7256d6e0ce40}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="addons\xmlSettings">
+      <UniqueIdentifier>{1df08788-dc2e-4a68-8700-a35cf4a6bd84}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="src\content">
+      <UniqueIdentifier>{544c7894-b960-4627-b03e-72e2969ca840}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="src\render">
+      <UniqueIdentifier>{8f6988cf-14cf-480c-96d9-6e9547fb0749}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="src\render\ribbons">
+      <UniqueIdentifier>{af5087a4-cc5c-4e25-b3da-b76436873882}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="src\content\data">
+      <UniqueIdentifier>{2b137afe-ed13-458d-b853-47321c36098f}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="src\content\assets">
+      <UniqueIdentifier>{eeaf0b41-5414-4712-be53-85dcb03d1520}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="src\events">
+      <UniqueIdentifier>{918356e1-ac49-4c3d-a02e-c29e25233c2e}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="src\model">
+      <UniqueIdentifier>{0e434b1a-04ad-4ef3-968a-63cf6b9d68a3}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="src\render\slideshow">
+      <UniqueIdentifier>{5fe9cd82-0cc3-4d45-a050-f334a547272b}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="src\render\slideshow\slide">
+      <UniqueIdentifier>{bcabbd59-fde5-4bfa-aefd-6302f7d98468}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="src\render\app">
+      <UniqueIdentifier>{5a23868b-0ad0-4228-8855-ab3de2c2fa4c}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="src\render\ui">
+      <UniqueIdentifier>{a9120dcd-ea83-4e5d-80aa-bca98a09127a}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="addons\msa">
+      <UniqueIdentifier>{cb9656c1-b095-481c-99f2-95ea952b61aa}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="addons\aou\display">
+      <UniqueIdentifier>{7462a4ee-745b-4126-b0e7-ad30f9c07b4b}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="addons\aou\display\button">
+      <UniqueIdentifier>{a4746748-2eee-4167-a5ad-88be23ea6974}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="addons\aou\display\gl">
+      <UniqueIdentifier>{fa93b342-6bf3-460a-8490-4501630a9e24}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="addons\aou\display\gl\light">
+      <UniqueIdentifier>{0d704249-e161-4bab-b42f-c4ab97d4b909}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="addons\aou\display\message">
+      <UniqueIdentifier>{3784c6dc-4a12-46a6-ab39-208e0331c07a}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="addons\aou\gui">
+      <UniqueIdentifier>{1bc6cf58-4beb-4944-8952-499bb0902d5c}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="addons\aou\interactiveobject">
+      <UniqueIdentifier>{9ef1c0fc-b9db-4ca8-a59d-001065a9d4ac}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="addons\aou\utils">
+      <UniqueIdentifier>{916d3c8a-4449-4455-83d7-ac851f6e3af6}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="addons\ofxFTGL">
+      <UniqueIdentifier>{37e74923-ae50-4bb3-b5ac-56d9eecae605}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="addons\ofxFTGL\src">
+      <UniqueIdentifier>{d2dcec2d-bd01-41df-89a4-5453446a77a9}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="addons\ofxFTGL\lib">
+      <UniqueIdentifier>{70d715cd-9ddb-4175-97da-1777c1d4fd83}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="src\render\media">
+      <UniqueIdentifier>{f4a9eca4-5103-4f6c-a8b3-acbc4ae545b7}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="src\render\slideshow\contents">
+      <UniqueIdentifier>{37e5c093-bff9-45d9-bf88-c6d18d96d010}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="src\render\slideshow\atomic">
+      <UniqueIdentifier>{1c1a6664-f452-4dda-b9b4-138c6c4b6266}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="addons\ofxArgs">
+      <UniqueIdentifier>{4316400f-1b1d-44d0-b5ad-a796d7c152a9}</UniqueIdentifier>
+    </Filter>
+  </ItemGroup>
+  <ItemGroup>
+    <ClInclude Include="src\App.h">
+      <Filter>src</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\..\addons\ofxTextSuite\src\ofxTextBlock.h">
+      <Filter>addons\textSuite</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\..\addons\ofxTextSuite\src\ofxTextSuite.h">
+      <Filter>addons\textSuite</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\..\addons\ofxTween\src\Easings\ofxEasing.h">
+      <Filter>addons\tween</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\..\addons\ofxTween\src\Easings\ofxEasingBack.h">
+      <Filter>addons\tween</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\..\addons\ofxTween\src\Easings\ofxEasingBounce.h">
+      <Filter>addons\tween</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\..\addons\ofxTween\src\Easings\ofxEasingCirc.h">
+      <Filter>addons\tween</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\..\addons\ofxTween\src\Easings\ofxEasingCubic.h">
+      <Filter>addons\tween</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\..\addons\ofxTween\src\Easings\ofxEasingElastic.h">
+      <Filter>addons\tween</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\..\addons\ofxTween\src\Easings\ofxEasingExpo.h">
+      <Filter>addons\tween</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\..\addons\ofxTween\src\Easings\ofxEasingLinear.h">
+      <Filter>addons\tween</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\..\addons\ofxTween\src\Easings\ofxEasingQuad.h">
+      <Filter>addons\tween</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\..\addons\ofxTween\src\Easings\ofxEasingQuart.h">
+      <Filter>addons\tween</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\..\addons\ofxTween\src\Easings\ofxEasingQuint.h">
+      <Filter>addons\tween</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\..\addons\ofxTween\src\Easings\ofxEasingSine.h">
+      <Filter>addons\tween</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\..\addons\ofxTween\src\ofxTween.h">
+      <Filter>addons\tween</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\..\addons\ofxUI\src\ofxUI.h">
+      <Filter>addons\ui</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\..\addons\ofxUI\src\ofxUI2DPad.h">
+      <Filter>addons\ui</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\..\addons\ofxUI\src\ofxUIBiLabelSlider.h">
+      <Filter>addons\ui</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\..\addons\ofxUI\src\ofxUIButton.h">
+      <Filter>addons\ui</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\..\addons\ofxUI\src\ofxUICanvas.h">
+      <Filter>addons\ui</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\..\addons\ofxUI\src\ofxUICircleSlider.h">
+      <Filter>addons\ui</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\..\addons\ofxUI\src\ofxUICustomImageButton.h">
+      <Filter>addons\ui</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\..\addons\ofxUI\src\ofxUIDropDownList.h">
+      <Filter>addons\ui</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\..\addons\ofxUI\src\ofxUIEventArgs.h">
+      <Filter>addons\ui</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\..\addons\ofxUI\src\ofxUIFPS.h">
+      <Filter>addons\ui</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\..\addons\ofxUI\src\ofxUIFPSSlider.h">
+      <Filter>addons\ui</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\..\addons\ofxUI\src\ofxUIImage.h">
+      <Filter>addons\ui</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\..\addons\ofxUI\src\ofxUIImageButton.h">
+      <Filter>addons\ui</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\..\addons\ofxUI\src\ofxUIImageSampler.h">
+      <Filter>addons\ui</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\..\addons\ofxUI\src\ofxUIImageSlider.h">
+      <Filter>addons\ui</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\..\addons\ofxUI\src\ofxUIImageToggle.h">
+      <Filter>addons\ui</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\..\addons\ofxUI\src\ofxUILabel.h">
+      <Filter>addons\ui</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\..\addons\ofxUI\src\ofxUILabelButton.h">
+      <Filter>addons\ui</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\..\addons\ofxUI\src\ofxUILabelToggle.h">
+      <Filter>addons\ui</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\..\addons\ofxUI\src\ofxUIMinimalSlider.h">
+      <Filter>addons\ui</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\..\addons\ofxUI\src\ofxUIMovingGraph.h">
+      <Filter>addons\ui</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\..\addons\ofxUI\src\ofxUIMultiImageButton.h">
+      <Filter>addons\ui</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\..\addons\ofxUI\src\ofxUIMultiImageSlider.h">
+      <Filter>addons\ui</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\..\addons\ofxUI\src\ofxUIMultiImageToggle.h">
+      <Filter>addons\ui</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\..\addons\ofxUI\src\ofxUINumberDialer.h">
+      <Filter>addons\ui</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\..\addons\ofxUI\src\ofxUIRadio.h">
+      <Filter>addons\ui</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\..\addons\ofxUI\src\ofxUIRangeSlider.h">
+      <Filter>addons\ui</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\..\addons\ofxUI\src\ofxUIRectangle.h">
+      <Filter>addons\ui</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\..\addons\ofxUI\src\ofxUIRotarySlider.h">
+      <Filter>addons\ui</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\..\addons\ofxUI\src\ofxUIScrollableCanvas.h">
+      <Filter>addons\ui</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\..\addons\ofxUI\src\ofxUISlider.h">
+      <Filter>addons\ui</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\..\addons\ofxUI\src\ofxUISpacer.h">
+      <Filter>addons\ui</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\..\addons\ofxUI\src\ofxUISpectrum.h">
+      <Filter>addons\ui</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\..\addons\ofxUI\src\ofxUITextInput.h">
+      <Filter>addons\ui</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\..\addons\ofxUI\src\ofxUIToggle.h">
+      <Filter>addons\ui</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\..\addons\ofxUI\src\ofxUIToggleMatrix.h">
+      <Filter>addons\ui</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\..\addons\ofxUI\src\ofxUIWaveform.h">
+      <Filter>addons\ui</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\..\addons\ofxUI\src\ofxUIWidget.h">
+      <Filter>addons\ui</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\..\addons\ofxUI\src\ofxUIWidgetWithLabel.h">
+      <Filter>addons\ui</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\..\addons\ofxXmlSettings\libs\tinyxml.h">
+      <Filter>addons\xmlSettings</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\..\addons\ofxXmlSettings\src\ofxXmlSettings.h">
+      <Filter>addons\xmlSettings</Filter>
+    </ClInclude>
+    <ClInclude Include="src\Assets.h">
+      <Filter>src\content\assets</Filter>
+    </ClInclude>
+    <ClInclude Include="src\Content.h">
+      <Filter>src\content</Filter>
+    </ClInclude>
+    <ClInclude Include="src\ContentConf.h">
+      <Filter>src\content</Filter>
+    </ClInclude>
+    <ClInclude Include="src\Fonts.h">
+      <Filter>src\content\assets</Filter>
+    </ClInclude>
+    <ClInclude Include="src\Ribbon.h">
+      <Filter>src\render\ribbons</Filter>
+    </ClInclude>
+    <ClInclude Include="src\Slide.h">
+      <Filter>src\render\slideshow\slide</Filter>
+    </ClInclude>
+    <ClInclude Include="src\ContentModel.h">
+      <Filter>src\content</Filter>
+    </ClInclude>
+    <ClInclude Include="src\LayoutEvent.h">
+      <Filter>src\events</Filter>
+    </ClInclude>
+    <ClInclude Include="src\RibbonEvent.h">
+      <Filter>src\events</Filter>
+    </ClInclude>
+    <ClInclude Include="src\RibbonsConf.h">
+      <Filter>src\render\ribbons</Filter>
+    </ClInclude>
+    <ClInclude Include="src\RibbonManager.h">
+      <Filter>src\render\ribbons</Filter>
+    </ClInclude>
+    <ClInclude Include="src\SlideConf.h">
+      <Filter>src\render\slideshow\slide</Filter>
+    </ClInclude>
+    <ClInclude Include="src\SlideModel.h">
+      <Filter>src\model</Filter>
+    </ClInclude>
+    <ClInclude Include="src\SlideShow.h">
+      <Filter>src\render\slideshow</Filter>
+    </ClInclude>
+    <ClInclude Include="src\SlideShowEvent.h">
+      <Filter>src\events</Filter>
+    </ClInclude>
+    <ClInclude Include="src\SlideShowManager.h">
+      <Filter>src\render\slideshow</Filter>
+    </ClInclude>
+    <ClInclude Include="src\SlideShowModel.h">
+      <Filter>src\model</Filter>
+    </ClInclude>
+    <ClInclude Include="src\UI.h">
+      <Filter>src\render\ui</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\..\addons\ofxMSAInteractiveObject\src\ofxMSAInteractiveObject.h">
+      <Filter>addons\msa</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\..\addons\aou\interactiveObject\baseObject\BaseObject.h">
+      <Filter>addons\aou\interactiveobject</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\..\addons\aou\display\FlashMessage.h">
+      <Filter>addons\aou\display\message</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\..\addons\aou\display\gl\GLDisplayList.h">
+      <Filter>addons\aou\display\gl</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\..\addons\aou\gui\GUIConfigurable.h">
+      <Filter>addons\aou\gui</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\..\addons\aou\display\ImageButton.h">
+      <Filter>addons\aou\display\button</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\..\addons\aou\utils\image\ImageList.h">
+      <Filter>addons\aou\utils</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\..\addons\aou\interactiveObject\InteractiveObject.h">
+      <Filter>addons\aou\interactiveobject</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\..\addons\aou\display\gl\light\LightConfig.h">
+      <Filter>addons\aou\display\gl\light</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\..\addons\aou\utils\spring\SimpleSpring.h">
+      <Filter>addons\aou\utils</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\..\addons\aou\utils\timer\SimpleTimer.h">
+      <Filter>addons\aou\utils</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\..\addons\aou\utils\timer\SimpleTimerEvent.h">
+      <Filter>addons\aou\utils</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\..\addons\aou\utils\singleton\Singleton.h">
+      <Filter>addons\aou\utils</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\..\addons\aou\display\UIElement.h">
+      <Filter>addons\aou\display</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\..\addons\aou\display\UIElementEvent.h">
+      <Filter>addons\aou\display</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\..\addons\ofxFTGL\src\ofxFTGL.h">
+      <Filter>addons\ofxFTGL\src</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\..\addons\ofxFTGL\src\ofxFTGLFont.h">
+      <Filter>addons\ofxFTGL\src</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\..\addons\ofxFTGL\src\ofxFTGLSimpleLayout.h">
+      <Filter>addons\ofxFTGL\src</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\..\addons\ofxFTGL\libs\FTGL\include\FTGL\FTBBox.h">
+      <Filter>addons\ofxFTGL\lib</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\..\addons\ofxFTGL\libs\FTGL\include\FTGL\FTBitmapGlyph.h">
+      <Filter>addons\ofxFTGL\lib</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\..\addons\ofxFTGL\libs\FTGL\include\FTGL\FTBuffer.h">
+      <Filter>addons\ofxFTGL\lib</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\..\addons\ofxFTGL\libs\FTGL\include\FTGL\FTBufferFont.h">
+      <Filter>addons\ofxFTGL\lib</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\..\addons\ofxFTGL\libs\FTGL\include\FTGL\FTBufferGlyph.h">
+      <Filter>addons\ofxFTGL\lib</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\..\addons\ofxFTGL\libs\FTGL\include\FTGL\FTExtrdGlyph.h">
+      <Filter>addons\ofxFTGL\lib</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\..\addons\ofxFTGL\libs\FTGL\include\FTGL\FTFont.h">
+      <Filter>addons\ofxFTGL\lib</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\..\addons\ofxFTGL\libs\FTGL\include\FTGL\ftgl.h">
+      <Filter>addons\ofxFTGL\lib</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\..\addons\ofxFTGL\libs\FTGL\include\FTGL\FTGLBitmapFont.h">
+      <Filter>addons\ofxFTGL\lib</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\..\addons\ofxFTGL\libs\FTGL\include\FTGL\FTGLExtrdFont.h">
+      <Filter>addons\ofxFTGL\lib</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\..\addons\ofxFTGL\libs\FTGL\include\FTGL\FTGLOutlineFont.h">
+      <Filter>addons\ofxFTGL\lib</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\..\addons\ofxFTGL\libs\FTGL\include\FTGL\FTGLPixmapFont.h">
+      <Filter>addons\ofxFTGL\lib</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\..\addons\ofxFTGL\libs\FTGL\include\FTGL\FTGLPolygonFont.h">
+      <Filter>addons\ofxFTGL\lib</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\..\addons\ofxFTGL\libs\FTGL\include\FTGL\FTGLTextureFont.h">
+      <Filter>addons\ofxFTGL\lib</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\..\addons\ofxFTGL\libs\FTGL\include\FTGL\FTGlyph.h">
+      <Filter>addons\ofxFTGL\lib</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\..\addons\ofxFTGL\libs\FTGL\include\FTGL\FTLayout.h">
+      <Filter>addons\ofxFTGL\lib</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\..\addons\ofxFTGL\libs\FTGL\include\FTGL\FTOutlineGlyph.h">
+      <Filter>addons\ofxFTGL\lib</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\..\addons\ofxFTGL\libs\FTGL\include\FTGL\FTPixmapGlyph.h">
+      <Filter>addons\ofxFTGL\lib</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\..\addons\ofxFTGL\libs\FTGL\include\FTGL\FTPoint.h">
+      <Filter>addons\ofxFTGL\lib</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\..\addons\ofxFTGL\libs\FTGL\include\FTGL\FTPolyGlyph.h">
+      <Filter>addons\ofxFTGL\lib</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\..\addons\ofxFTGL\libs\FTGL\include\FTGL\FTSimpleLayout.h">
+      <Filter>addons\ofxFTGL\lib</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\..\addons\ofxFTGL\libs\FTGL\include\FTGL\FTTextureGlyph.h">
+      <Filter>addons\ofxFTGL\lib</Filter>
+    </ClInclude>
+    <ClInclude Include="src\AppRenderConf.h">
+      <Filter>src\render\app</Filter>
+    </ClInclude>
+    <ClInclude Include="src\AppRenderer.h">
+      <Filter>src\render\app</Filter>
+    </ClInclude>
+    <ClInclude Include="src\VideoPlayer.h">
+      <Filter>src\render\media</Filter>
+    </ClInclude>
+    <ClInclude Include="src\MediaPlayer.h">
+      <Filter>src\render\media</Filter>
+    </ClInclude>
+    <ClInclude Include="src\AudioPlayer.h">
+      <Filter>src\render\media</Filter>
+    </ClInclude>
+    <ClInclude Include="src\ChapterModel.h">
+      <Filter>src\model</Filter>
+    </ClInclude>
+    <ClInclude Include="src\ContentsSlide.h">
+      <Filter>src\render\slideshow\contents</Filter>
+    </ClInclude>
+    <ClInclude Include="src\ImageBlock.h">
+      <Filter>src\render\slideshow\atomic</Filter>
+    </ClInclude>
+    <ClInclude Include="src\TextBlock.h">
+      <Filter>src\render\slideshow\atomic</Filter>
+    </ClInclude>
+    <ClInclude Include="src\ChapterButton.h">
+      <Filter>src\render\slideshow\contents</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\..\addons\ofxArgs\src\ofxArgs.h">
+      <Filter>addons\ofxArgs</Filter>
+    </ClInclude>
+    <ClInclude Include="src\MediaOverlay.h">
+      <Filter>src\render\slideshow\atomic</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\..\addons\ofxUI\src\ofxUIPageManager.h">
+      <Filter>addons\ui</Filter>
+    </ClInclude>
+  </ItemGroup>
+</Project>

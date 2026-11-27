@@ -1,0 +1,137 @@
+<!--
+XML content for the artefact table:
+"Inspiring The Nation"
+-->
+<content>
+	<title><![CDATA[Inspiring the Nation]]></title>
+	<date><![CDATA[(2003-2007)]]></date>
+	<slideshows>
+		<slideshow mediapath="Inspiring a Nation/Education/">
+			<title><![CDATA[Education]]></title>
+			<body><![CDATA[In the modern, technological world, a good education is more important than ever. Obasanjo’s educational reforms aimed to equip young Nigerians to play a full part in a thriving nation.]]></body>
+			<buttonLabel><![CDATA[Education]]></buttonLabel>
+			<colour><![CDATA[0x21a99c]]></colour>
+			<chapter>
+				<title><![CDATA[Universal Basic Education]]></title>
+				<image src="Challenges facing Nigerian education/TopFotoimw0012880landing.jpg" />
+				<slide type="image">
+					<title><![CDATA[Universal Basic Education]]></title>
+					<subtitle><![CDATA[]]></subtitle>
+					<keydates><![CDATA[]]></keydates>
+					<body><![CDATA[In 1999 Obasanjo launched the Universal Basic Education Programme, to provide free education for children between
+6 and 15.]]></body>
+					<caption><![CDATA[School children in Bauchi 1999.]]></caption>
+					<image src="Challenges facing Nigerian education/TopFotoimw0012880.jpg" />
+				</slide>
+			</chapter>
+			<chapter>
+				<title><![CDATA[More Children in School]]></title>
+				<image src="Universal basic education programme/Rex_879266Elanding.jpg" />
+				<slide type="image">
+					<title><![CDATA[More Children in School]]></title>
+					<body><![CDATA[Between 1999 and 2005 enrolment increased in primary schools from 17 million to 22 million and in secondary schools from 3.8 million to 6.2 million.]]></body>
+					<caption><![CDATA[School children in Abuja, 2009.]]></caption>
+					<image src="Universal basic education programme/Rex_879266E.jpg" />
+				</slide>
+			</chapter>	
+			<chapter>
+				<title><![CDATA[Aims of Education]]></title>
+				<image src="Universal basic education programme/PA-2417244landing.jpg" />
+				<slide type="image">
+					<title><![CDATA[Aims of Education]]></title>
+					<body><![CDATA['The objective of any educational system ... must be to nurture the mind of every citizen towards the creation of a good society and capacity to compete globally.’]]></body>
+					<caption><![CDATA[Classroom in Lagos, 2005.]]></caption>
+					<image src="Universal basic education programme/PA-2417244.jpg" />
+				</slide>
+			</chapter>
+			<chapter>
+				<title><![CDATA[Universities]]></title>
+				<image src="University Reform/RTR1JD1Rlanding.jpg" />
+				<slide type="image">
+					<title><![CDATA[Universities]]></title>
+					<body><![CDATA[The University Autonomy Act 2003 enabled Universities to improve their services with private funding. By 2008 Nigeria had 33 private, 27 federal, and 34 state universities.]]></body>
+					<caption><![CDATA[Graduates of the University of Ibadan, 2006.]]></caption>
+					<image src="University Reform/RTR1JD1R.jpg" />
+				</slide>
+			</chapter>	
+		</slideshow>
+		<slideshow mediapath="Inspiring a Nation/Employment/">
+			<title><![CDATA[Employment]]></title>
+			<body><![CDATA[Providing employment and lifting people out of poverty were key objectives of Obasanjo’s second presidential term. During this time, the rapid expansion of telecommunications brought jobs and opportunities for many Nigerians.]]></body>
+			<buttonLabel><![CDATA[Employment]]></buttonLabel>
+			<colour><![CDATA[0xc0b61d]]></colour>
+			<chapter>
+				<title><![CDATA[The Problem of Poverty]]></title>
+				<image src="Challenge of job creation/PA-17318469landing.jpg" />
+				<slide type="image">
+					<title><![CDATA[The Problem of Poverty]]></title>
+					<body><![CDATA[Under military rule, corruption and economic mismanagement, combined with high population growth, meant that in 1999 much of Nigeria was poor.]]></body>
+					<caption><![CDATA[A poor neighbourhood, Ugborodo, Escravos.]]></caption>
+					<image src="Challenge of job creation/PA-17318469.jpg" />
+				</slide>
+			</chapter>	
+			<chapter>
+				<title><![CDATA[Providing Opportunities]]></title>
+				<image src="National Poverty eradication programme/ARXCT6landing.jpg" />
+				<slide type="image">
+					<title><![CDATA[Providing Opportunities]]></title>
+					<body><![CDATA[In 2001 Obasanjo launched the National Poverty Eradication Programme to provide jobs and training to lift unemployed young people out of poverty.]]></body>
+					<caption><![CDATA[A shanty town in Lagos.]]></caption>
+					<image src="National Poverty eradication programme/ARXCT6.jpg" />
+				</slide>
+			</chapter>
+			<chapter>
+				<title><![CDATA[The Telecommunications Boom]]></title>
+				<image src="Telecomunications/ARWBHFlanding.jpg" />
+				<slide type="image">
+					<title><![CDATA[The Telecommunications Boom]]></title>
+					<body><![CDATA[During Obasanjo’s presidency, many jobs were created in telecommunications, which became Nigeria’s fastest growing industry.]]></body>
+					<caption><![CDATA[A mobile phone card seller, 2006.]]></caption>
+					<image src="Telecomunications/ARWBHF.jpg" />
+				</slide>
+			</chapter>
+			<chapter>
+				<title><![CDATA[Jobs for Young People]]></title>
+				<image src="Telecomunications/Rex_879266Dlanding.jpg" />
+				<slide type="image">
+					<title><![CDATA[Jobs for Young People]]></title>
+					<body><![CDATA[By 2007 the growth of Nigeria’s telecommunications industry had created around 400,000 jobs, particularly for young people.]]></body>
+					<caption><![CDATA[Mobile phones create opportunities for young people, Abuja, 2009.]]></caption>
+					<image src="Telecomunications/Rex_879266D.jpg" />
+				</slide>
+				<slide type="image">
+					<title><![CDATA[Transforming Business]]></title>
+					<body><![CDATA[The Nigerian telecommunications boom has transformed the economy, creating new dealerships and retail outlets, and transforming the way business is done.]]></body>
+					<caption><![CDATA[Mobile phones and accessories for sale, Lagos 2006.]]></caption>
+					<image src="Telecomunications/PA-3325762.jpg" />
+				</slide>
+			</chapter>
+		</slideshow>
+		<slideshow mediapath="Inspiring a Nation/Fighting Corruption/">
+			<title><![CDATA[Fighting Corruption]]></title>
+			<body><![CDATA[Fighting corruption remained a priority for Obasanjo in his second term as President. No one was immune from prosecution. Government, big business and small-scale fraud were all investigated.]]></body>
+			<buttonLabel><![CDATA[Fighting Corruption]]></buttonLabel>
+			<colour><![CDATA[0xe87542]]></colour>
+			<chapter>
+				<title><![CDATA[A Firm Commitment]]></title>
+				<image src="Confronting the culture of corruption/RTRMFLSlanding.jpg" />
+				<slide type="image">
+					<title><![CDATA[A Firm Commitment]]></title>
+					<body><![CDATA[In his inaugural speech, Obasanjo declared: ‘Corruption, the greatest bane of our society today, will be tackled head-on at all levels.’]]></body>
+					<caption><![CDATA[Obasanjo promises to fight corruption and restore prosperity to Nigeria.]]></caption>
+					<image src="Confronting the culture of corruption/RTRMFLS.jpg" />
+				</slide>
+			</chapter>
+			<chapter>
+				<title><![CDATA[Action on Fraud]]></title>
+				<image src="Confronting the culture of corruption/PA-2499409landing.jpg" />	
+				<slide type="image">
+					<title><![CDATA[Action on Fraud]]></title>
+					<body><![CDATA[Obasanjo's government cracked down hard on Internet fraud, which had grown to the point that it was associated with Nigeria all over the world.]]></body>
+					<caption><![CDATA[Warning signs about fraudulent emails in an Internet café, Lagos, 2005.]]></caption>
+					<image src="Confronting the culture of corruption/PA-2499409.jpg" />
+				</slide>
+			</chapter>
+		</slideshow>
+	</slideshows>
+</content>		

@@ -1,0 +1,258 @@
+{ 
+	"quiz": [
+		{
+			"id": 0,
+			"question": "A fox has been prowling round your chicken shed.<br>Do you...",
+			"answers": [
+				"Fix more lights in your chicken shed?",
+				"Stay up all night to guard your chickens?",
+				"Strengthen the fence around the shed?"
+			],
+			"results": [
+				"Lights attract foxes. Frightened chickens lay fewer eggs.",
+				"You can't stay awake every night! You will be too tired to work your farm.",
+				"A strong wire fence will protect your chickens."
+			],
+			"correctAnswerIndex": 2
+		},
+		{
+			"id": 1,
+			"question": "Your new yams have began to sprout.<br>Do you...",
+			"answers": [
+				"Make sure they are shaded by trees and bushes?",
+				"Leave them to grow without doing anything?",
+				"Put fertiliser on the soil?"
+			],
+			"results": [
+				"Yams grow best in full sunlight.",
+				"A growing plant takes nutrients (food) from the soil. If you do nothing, the soil will lose its nutrients.",
+				"Fertilisers provide nutrients (food) for your yams, helping them to grow big."
+			],
+			"correctAnswerIndex": 2
+		},
+		{
+			"id": 2,
+			"question": "You plant your seed yams in October.<br>It is hot. Do you...",
+			"answers": [
+				"Just leave the seed yams to sprout?",
+				"Say \"The yams need water. I will wait for rain to come\"?",
+				"Spread a mulch on the soil? A mulch is a layer of manure (animal dung) or compost (rotted plants)."
+			],
+			"results": [
+				"If seed yams dry out in hot weather, they may never sprout.",
+				"You can wait for rain. But in the dry season you can wait a long, long time!",
+				"In the dry season, a mulch keeps the soil moist so the yams will sprout."
+			],
+			"correctAnswerIndex": 2
+		},
+		{
+			"id": 3,
+			"question": "Beetles are eating your yams.<br>Do you...",
+			"answers": [
+				"Breed rabbits to eat the beetles?",
+				"Wait for the beetles to go away?",
+				"Spray your yams with insecticide?"
+			],
+			"results": [
+				"Rabbits eat beetles, but they eat yams too!",
+				"If you do nothing, more and more beetles will come.",
+				"Insecticide kills beetles."
+			],
+			"correctAnswerIndex": 2
+		},
+		{
+			"id": 4,
+			"question": "You have planted your cocoa seed.<br>Do you...",
+			"answers": [
+				"Put a stick in the ground for each cocoa plant to grow around?",
+				"Make sure your cocoa plants get maximum sunshine?",
+				"Plant another crop, like maize or cassava, around your cocoa?"
+			],
+			"results": [
+				"Cocoa plants are not climbing plants. No need for sticks!",
+				"Cocoa plants do not like too much sunshine.",
+				"A good idea. Young cocoa plants grow best in shade."
+			],
+			"correctAnswerIndex": 2
+		},
+		{
+			"id": 5,
+			"question": "Your cows, sheep or goats have grazed the grass right down. Do you...",
+			"answers": [
+				"Let weeds grow up in place of grass?",
+				"Keep fewer cows, sheep or goats?",
+				"Use electric or barbed wire fences so that some areas of grass are grazed while others are allowed to grow?"
+			],
+			"results": [
+				"Some weeds are poisonous to animals.",
+				"If you keep fewer animals, your farm will become poorer.",
+				"Fencing keeps animals off the grass while it grows. When they have eaten one area of grass, you can move them to another."
+			],
+			"correctAnswerIndex": 2
+		},
+		{
+			"id": 6,
+			"question": "Some of your chickens have been infected with worms. Do you...",
+			"answers": [
+				"Say, \"This is what happens. Chickens get sick\"?",
+				"Decide to watch carefully for any signs of infection in future?",
+				"Make sure that the chickens are kept in good conditions, such as land that is well drained?"
+			],
+			"results": [
+				"If you do nothing, all your chickens could eventually die.",
+				"It's good to watch out in future. But you must act now to fight the infection, or your chickens will die.",
+				"Good living conditions keep birds and animals healthy. Chickens like dry conditions."
+			],
+			"correctAnswerIndex": 2
+		},
+		{
+			"id": 7,
+			"question": "Your rice crop is being eaten by birds.<br>Do you...",
+			"answers": [
+				"Send a worker to scare the birds away?",
+				"Put dogs out to bark and drive away the birds?",
+				"Build a scarecrow?"
+			],
+			"results": [
+				"Your farm workers have other important jobs to do.",
+				"A dog can't bark all day. When the barking stops, the birds will come back.",
+				"Scarecrows can stand in the field all day. They are cheap and effective."
+			],
+			"correctAnswerIndex": 2
+		},
+		{
+			"id": 8,
+			"question": "You get the chance to buy cheap, low quality feed for your goats. Do you...",
+			"answers": [
+				"Buy it and save some money?",
+				"Say \"Why buy goat food? They can just eat the grass?\"",
+				"Buy good quality feed instead, even if it costs more?"
+			],
+			"results": [
+				"Animals need good food to stay healthy. Poor food means sick goats.",
+				"Grass does not provide goats with all the nourishment they need.",
+				"The money is well spent. If your goats eat well, they will thrive."
+			],
+			"correctAnswerIndex": 2
+		}
+	],
+
+	"score": [
+		{
+			"title": "TOP SCORE!",
+			"subtitle": "YOU ARE A GREAT FARMER!!",
+			"caption": "You can afford to buy a new tractor.",
+			"image": "img/results/reward1.png"
+		},
+		{
+			"title": "WELL DONE!",
+			"subtitle": "YOU ARE A GOOD FARMER!",
+			"caption": "You can afford to employ an extra farm worker.",
+			"image": "img/results/reward2.png"
+		},
+		{
+			"title": "NOT SO GOOD.",
+			"subtitle": "YOU MUST TRY HARDER TO MAKE A PROFIT!",
+			"caption": "You have made just enough money to keep your farm going. But you have not made any profit.",
+			"image": "img/results/reward3.png"
+		},
+		{
+			"title": "HELP!",
+			"subtitle":"YOUR FARM IS STRUGGLING!",
+			"caption": "You do not know if you will have enough money to keep your farm going next year.",
+			"image": "img/results/reward4.png"
+		}
+	],
+
+	"farmItems": [
+		{
+			"id": 8,
+			"name": "tractor",
+			"image": "img/rewards/09_Tractor.svg",
+			"destinationX": 170,
+			"destinationY": 140,
+			"startScale": 0.7,
+			"startY": -100,
+			"scale": 0.9
+		},
+		{
+			"id": 7,
+			"name": "tools",
+			"image": "img/rewards/08_Tools.svg",
+			"destinationX": 1150,
+			"destinationY": -50,
+			"startY": -100,
+			"startScale": 0.7,
+			"scale": 0.7
+		},
+		{
+			"id": 6,
+			"name": "automatic-feeder",
+			"image": "img/rewards/07_AutomaticFeeder.svg",
+			"destinationX": 1000,
+			"destinationY": -90,
+			"startY": -100,
+			"startScale": 0.7,
+			"scale": 0.45
+		},
+		{
+			"id": 5,
+			"name": "fence",
+			"image": "img/rewards/06_Fence.svg",
+			"destinationX": 1470,
+			"destinationY": -105,
+			"startY": -100,
+			"startScale": 0.7,
+			"scale": 1
+		},
+		{
+			"id": 4,
+			"name": "dog-house",
+			"image": "img/rewards/05_DogHouse.svg",
+			"destinationX": 520,
+			"destinationY": -50,
+			"startY": -100,
+			"scale": 0.45
+		},
+		{
+			"id": 3,
+			"name": "feed",
+			"image": "img/rewards/04_Feed.svg",
+			"destinationX": -20,
+			"destinationY": 30,
+			"startScale": 0.7,
+			"startY": -100,
+			"scale": 0.4
+		},
+		{
+			"id": 2,
+			"name": "silo",
+			"image": "img/rewards/03_Silo.svg",
+			"destinationX": -90,
+			"destinationY": -65,
+			"startY": -100,
+			"startScale": 0.7,
+			"scale": 0.9
+		},		
+		{
+			"id": 1,
+			"name": "fertilizer",
+			"image": "img/rewards/02_Fertilizer.svg",
+			"destinationX": 1500,
+			"destinationY": -95,
+			"startY": -30,
+			"startScale": 0.4,
+			"scale": 0.3
+		},
+		{
+			"id": 0,
+			"name": "chicken-shed",
+			"image": "img/rewards/01_ChickenShed.svg",
+			"destinationX": 780,
+			"destinationY": -100,
+			"startY": -100,
+			"startScale": 0.7,
+			"scale": 0.4
+		}
+	]
+}

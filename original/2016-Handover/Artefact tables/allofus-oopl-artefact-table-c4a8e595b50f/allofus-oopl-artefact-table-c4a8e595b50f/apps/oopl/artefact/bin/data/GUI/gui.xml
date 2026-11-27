@@ -1,0 +1,25 @@
+<Widget>
+    <Kind>2</Kind>
+    <Name>show page list</Name>
+    <Value>1</Value>
+</Widget>
+<Widget>
+    <Kind>4</Kind>
+    <Name>bg r</Name>
+    <Value>98.357147217</Value>
+</Widget>
+<Widget>
+    <Kind>4</Kind>
+    <Name>bg g</Name>
+    <Value>123.857139587</Value>
+</Widget>
+<Widget>
+    <Kind>4</Kind>
+    <Name>bg b</Name>
+    <Value>182.142868042</Value>
+</Widget>
+<Widget>
+    <Kind>4</Kind>
+    <Name>bg a</Name>
+    <Value>240.000000000</Value>
+</Widget>

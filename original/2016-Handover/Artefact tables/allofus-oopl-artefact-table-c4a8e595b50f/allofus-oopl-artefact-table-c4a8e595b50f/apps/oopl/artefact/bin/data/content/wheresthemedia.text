@@ -1,0 +1,2 @@
+All image and video media content is stored outside the repository so's not to bloat the repo size.
+Media should be downloaded from the repo downloads and unzipped into this directory.

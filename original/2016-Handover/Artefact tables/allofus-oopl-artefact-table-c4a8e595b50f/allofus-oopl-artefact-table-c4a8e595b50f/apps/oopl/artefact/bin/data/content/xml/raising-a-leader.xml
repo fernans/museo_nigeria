@@ -1,0 +1,354 @@
+<!--
+XML content for the artefact table:
+"What Makes a Leader"
+-->
+<content>
+
+	<!-- Table title and date, these appear at the top of the table -->
+	<title><![CDATA[What Makes a Leader]]></title>
+	<date><![CDATA[(1937 - 1975)]]></date>
+	
+	<slideshows>
+
+		<!--
+		A slideshow represents one content section/ribbon on a table
+		Each slideshow contains a series of slides
+		mediapath tells the application where to find media for this slideshow
+		-->
+		<slideshow mediapath="Raising A Leader/National Unity/">
+
+			<!-- Slideshow title and body are displayed when a slide show is opened -->
+			<title><![CDATA[National Unity]]></title>
+			<body><![CDATA[Lorem ipsum dolor sit amet, consectetur adipisicing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua.]]></body>
+			<!-- button label is used for the buttons at the bottom of the screen -->
+			<buttonLabel><![CDATA[National Unity]]></buttonLabel>
+			<colour><![CDATA[0x21a99c]]></colour>
+
+			<!--
+			Slides are divided in chapters.
+			A slideshow can have 1 - 4 chapters and no more.
+			Chapters are shown when a slideshow is opened as a way of navigating straight to their first slide
+			-->
+			<chapter>
+
+				<!-- chapter title and image are shown on the contents page when a slideshow is opened -->
+				<!-- image paths are added to the slideshow mediapath to create the full path -->
+				<title><![CDATA[A Nation Divided]]></title>
+				<image src="A Nation Divided/chapter-image.jpg" />
+
+				<!--
+				slide type is either image, video or audio.
+				image types require an image e.g.
+					<image src="01-a-nation-divided/C_BE060525.jpg" />
+				video types require an image and a video e.g.
+					<image src="01-a-nation-divided/test.png" />
+					<video src="01-a-nation-divided/test.mov" />
+				 -->
+				<slide type="image">
+					<title><![CDATA[Reconstruction & Reconciliation]]></title>
+					<subtitle><![CDATA[]]></subtitle>
+					<keydates><![CDATA[]]></keydates>
+					<body><![CDATA[To heal the bitter divisions caused by civil war, the government announced that there had been "No Victor, No Vanquished". Obasanjo organised the reconstruction of war-damaged buildings and bridges.]]></body>
+					<caption><![CDATA["Why Nigerian Soldiers Do Reconstruction Work" article in Morning Post, 6 June 1972]]></caption>
+					<image src="A Nation Divided/C_BE060525.jpg" />
+				</slide>
+				<slide type="video">
+					<title><![CDATA[A Nation Divided]]></title>
+					<subtitle><![CDATA[]]></subtitle>
+					<keydates><![CDATA[]]></keydates>
+					<body><![CDATA[TEST VIDEO]]></body>
+					<caption><![CDATA['Why Nigerin soldiers...']]></caption>
+					<image src="A Nation Divided/test.png" />
+					<video src="A Nation Divided/test.mov" />
+				</slide>
+				<slide type="image">
+					<title><![CDATA[A Nation Divided]]></title>
+					<subtitle><![CDATA[]]></subtitle>
+					<keydates><![CDATA[]]></keydates>
+					<body><![CDATA[]]></body>
+					<caption><![CDATA[]]></caption>
+					<image src="A Nation Divided/caption 1.jpg" />
+				</slide>
+				<slide type="image">
+					<title><![CDATA[A Nation Divided]]></title>
+					<subtitle><![CDATA[Ethnic/Political divisions]]></subtitle>
+					<keydates><![CDATA[]]></keydates>
+					<body><![CDATA['Executors of Jan 15 coup named', front page of Sunday Times, 15 Jan 1967]]></body>
+					<caption><![CDATA[]]></caption>
+					<image src="A Nation Divided/G308.jpg" />
+				</slide>
+				<slide type="image">
+					<title><![CDATA[A Nation Divided]]></title>
+					<subtitle><![CDATA[]]></subtitle>
+					<keydates><![CDATA[]]></keydates>
+					<body><![CDATA[Nigerian regional leaders, 1962 (left to right): Ahmadu Bello (northern), Abafemi Awolowo (western) and Ndamdi Azikiwe (eastern)]]></body>
+					<caption><![CDATA[]]></caption>
+					<image src="A Nation Divided/C_BE060525.jpg" />
+				</slide>
+				<slide type="image">
+					<title><![CDATA[A Nation Divided]]></title>
+					<subtitle><![CDATA[Ethnic/Political divisions]]></subtitle>
+					<keydates><![CDATA[]]></keydates>
+					<body><![CDATA[Nigerian Prime Minister Abubakar Tafewa Balewa at the African Summit Conference, Addis Ababa, 1963]]></body>
+					<caption><![CDATA[]]></caption>
+					<image src="A Nation Divided/C_U1380232.jpg" />
+				</slide>
+			</chapter>
+
+
+			<chapter>
+				<title><![CDATA[Civil War]]></title>
+				<body><![CDATA[Lorem ipsum dolor sit amet, consectetur adipisicing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua.]]></body>
+				<image src="A Nation Divided/chapter-image.jpg" />
+				<slide type="image">
+					<title><![CDATA[Civil War]]></title>
+					<subtitle><![CDATA[]]></subtitle>
+					<keydates><![CDATA[]]></keydates>
+					<body><![CDATA[]]></body>
+					<caption><![CDATA[]]></caption>
+					<image src="Civil War/caption 2.gif" />
+				</slide>
+				<slide type="image">
+					<title><![CDATA[Civil War]]></title>
+					<subtitle><![CDATA[Biafra]]></subtitle>
+					<keydates><![CDATA[1967]]></keydates>
+					<body><![CDATA[Flag of the Republic of Biafra, 1967-70]]></body>
+					<caption><![CDATA[]]></caption>
+					<image src="Civil War/A292.jpg" />
+				</slide>
+				<slide type="image">
+					<title><![CDATA[Civil War]]></title>
+					<subtitle><![CDATA[Biafra]]></subtitle>
+					<keydates><![CDATA[1967]]></keydates>
+					<body><![CDATA[The Biafran leader Odumegwu Ojukwu]]></body>
+					<caption><![CDATA[]]></caption>
+					<image src="Civil War/A1317.jpg" />
+				</slide>
+				<slide type="image">
+					<title><![CDATA[Civil War]]></title>
+					<subtitle><![CDATA[Biafra]]></subtitle>
+					<keydates><![CDATA[1967]]></keydates>
+					<body><![CDATA['Obasnajo calls for re-dedication', article in Nigerian Tribune, 5 Jan 1970]]></body>
+					<caption><![CDATA[]]></caption>
+					<image src="Civil War/G309.jpg" />
+				</slide>
+				<slide type="image">
+					<title><![CDATA[Civil War]]></title>
+					<subtitle><![CDATA[Biafra]]></subtitle>
+					<keydates><![CDATA[1967]]></keydates>
+					<body><![CDATA[Map of Nigeria showing the Republic of Biafra]]></body>
+					<caption><![CDATA[]]></caption>
+					<image src="Civil War/tp5_Map_of_Biafra.jpg" />
+				</slide>
+				<slide type="image">
+					<title><![CDATA[Civil War]]></title>
+					<subtitle><![CDATA[Biafra]]></subtitle>
+					<keydates><![CDATA[1967]]></keydates>
+					<body><![CDATA[Timewatch-Biafra: Fighting a War without guns]]></body>
+					<caption><![CDATA[]]></caption>
+					<image src="Civil War/Play 1.jpg" />
+				</slide>
+			</chapter>
+				
+
+			<chapter>
+				<title><![CDATA[National Unity]]></title>
+				<body><![CDATA[Lorem ipsum dolor sit amet, consectetur adipisicing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua.]]></body>
+				<image src="A Nation Divided/chapter-image.jpg" />
+				<slide type="image">
+					<title><![CDATA[Operation Tailwind]]></title>
+					<subtitle><![CDATA[]]></subtitle>
+					<keydates><![CDATA[]]></keydates>
+					<body><![CDATA[]]></body>
+					<caption><![CDATA[]]></caption>
+					<image src="Operation Tailwind/caption 3.gif" />
+				</slide>
+				<slide type="image">
+					<title><![CDATA[Operation Tailwind]]></title>
+					<subtitle><![CDATA[]]></subtitle>
+					<keydates><![CDATA[]]></keydates>
+					<body><![CDATA[Obasanjo in camouflage uniform, inspecting frontline troops, c.1969-70]]></body>
+					<caption><![CDATA[]]></caption>
+					<image src="Operation Tailwind/A258.JPG" />
+				</slide>
+				<slide type="image">
+					<title><![CDATA[Operation Tailwind]]></title>
+					<subtitle><![CDATA[]]></subtitle>
+					<keydates><![CDATA[]]></keydates>
+					<body><![CDATA['The End of the War Came Like a Flash of Lightning', article in Sunday Tribune, 17 Sept 1978]]></body>
+					<caption><![CDATA[]]></caption>
+					<image src="Operation Tailwind/G310.JPG" />
+				</slide>
+				<slide type="image">
+					<title><![CDATA[Operation Tailwind]]></title>
+					<subtitle><![CDATA[]]></subtitle>
+					<keydates><![CDATA[]]></keydates>
+					<body><![CDATA['Why Federal Troops Lost Owerri', article in Daily Times, 17 May 1969]]></body>
+					<caption><![CDATA[]]></caption>
+					<image src="Operation Tailwind/G311.JPG" />
+				</slide>
+				<slide type="image">
+					<title><![CDATA[Operation Tailwind]]></title>
+					<subtitle><![CDATA[]]></subtitle>
+					<keydates><![CDATA[]]></keydates>
+					<body><![CDATA['Biafra Radio Captured', article in Nigerian Tribune, 15 Jan 1970]]></body>
+					<caption><![CDATA[]]></caption>
+					<image src="Operation Tailwind/G312.JPG" />
+				</slide>
+				<slide type="image">
+					<title><![CDATA[Operation Tailwind]]></title>
+					<subtitle><![CDATA[]]></subtitle>
+					<keydates><![CDATA[]]></keydates>
+					<body><![CDATA[BBC-Twentieth Century focus: Civil war in Nigeria]]></body>
+					<caption><![CDATA[]]></caption>
+					<image src="Operation Tailwind/Play 3.jpg" />
+				</slide>
+			</chapter>
+
+			<chapter>
+				<title><![CDATA[Reconstruction & Reconciliation]]></title>
+				<body><![CDATA[Lorem ipsum dolor sit amet, consectetur adipisicing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua.]]></body>
+				<image src="A Nation Divided/chapter-image.jpg" />
+				<slide type="image">
+					<title><![CDATA[Reconstruction & Reconciliation]]></title>
+					<subtitle><![CDATA[]]></subtitle>
+					<keydates><![CDATA[]]></keydates>
+					<body><![CDATA[To heal the bitter divisions caused by civil war, the government announced that there had been "No Victor, No Vanquished". Obasanjo organised the reconstruction of war-damaged buildings and bridges.]]></body>
+					<caption><![CDATA["Why Nigerian Soldiers Do Reconstruction Work" article in Morning Post, 6 June 1972]]></caption>
+					<image src="Reconstruction and reconciliation/caption 4.jpg" />
+				</slide>
+				<slide type="image">
+					<title><![CDATA[Reconstruction & Reconciliation]]></title>
+					<subtitle><![CDATA[]]></subtitle>
+					<keydates><![CDATA[]]></keydates>
+					<body><![CDATA['Why Nigerian Soldiers Do Reconstruction Work', article in Morning Post, 6 June 1972]]></body>
+					<caption><![CDATA[]]></caption>
+					<image src="Reconstruction and reconciliation/A612.jpg" />
+				</slide>
+				<slide type="image">
+					<title><![CDATA[Reconstruction & Reconciliation]]></title>
+					<subtitle><![CDATA[]]></subtitle>
+					<keydates><![CDATA[]]></keydates>
+					<body><![CDATA['Owners Get Back Houses in Kaduna', article in Daily Times, 15 Jan 1971]]></body>
+					<caption><![CDATA[]]></caption>
+					<image src="Reconstruction and reconciliation/G317.jpg" />
+				</slide>
+				<slide type="image">
+					<title><![CDATA[Reconstruction & Reconciliation]]></title>
+					<subtitle><![CDATA[]]></subtitle>
+					<keydates><![CDATA[]]></keydates>
+					<body><![CDATA['Pledge on Assets Abandoned in Rivers State', article in Daily Times, 30 Jan 1971]]></body>
+					<caption><![CDATA[]]></caption>
+					<image src="Reconstruction and reconciliation/G319.jpg" />
+				</slide>
+				<slide type="image">
+					<title><![CDATA[Reconstruction & Reconciliation]]></title>
+					<subtitle><![CDATA[]]></subtitle>
+					<keydates><![CDATA[]]></keydates>
+					<body><![CDATA['Mournful Epilogue Over Abandoned Properties', article in Daily Times, 22 Feb 1971]]></body>
+					<caption><![CDATA[]]></caption>
+					<image src="Reconstruction and reconciliation/G315.jpg" />
+				</slide>
+			</chapter>
+
+		</slideshow>
+
+
+
+
+
+
+		<slideshow mediapath="Raising A Leader/Education/">
+			<title><![CDATA[Education]]></title>
+			<body><![CDATA[REPLACE ME]]></body>
+			<buttonLabel><![CDATA[Education]]></buttonLabel>
+			<colour><![CDATA[0xc0b61d]]></colour>
+			<chapter>
+				<title><![CDATA[REPLACE ME]]></title>
+				<image src="replace/me.jpg" />
+				<slide type="image">
+					<title><![CDATA[REPLACE ME]]></title>
+					<body><![CDATA[REPLACE ME]]></body>
+					<caption><![CDATA[REPLACE ME]]></caption>
+					<image src="replace/me.jpg" />
+				</slide>
+				<!-- Add more slides! -->
+			</chapter>
+			<!-- Add more chapters! -->
+		</slideshow>
+
+
+
+
+
+
+		<slideshow mediapath="Raising A Leader/Conflict Resolution/">
+			<title><![CDATA[Conflict Resolution]]></title>
+			<body><![CDATA[REPLACE ME]]></body>
+			<buttonLabel><![CDATA[Conflict Resolution]]></buttonLabel>
+			<colour><![CDATA[0xea7b48]]></colour>
+			<chapter>
+				<title><![CDATA[REPLACE ME]]></title>
+				<image src="replace/me.jpg" />
+				<slide type="image">
+					<title><![CDATA[REPLACE ME]]></title>
+					<body><![CDATA[REPLACE ME]]></body>
+					<caption><![CDATA[REPLACE ME]]></caption>
+					<image src="replace/me.jpg" />
+				</slide>
+				<!-- Add more slides! -->
+			</chapter>
+			<!-- Add more chapters! -->
+		</slideshow>
+
+
+
+
+
+
+		<slideshow mediapath="Raising A Leader/African Unity/">
+			<title><![CDATA[African Unity]]></title>
+			<body><![CDATA[REPLACE ME]]></body>
+			<buttonLabel><![CDATA[African Unity]]></buttonLabel>
+			<colour><![CDATA[0x3c99c5]]></colour>
+			<chapter>
+				<title><![CDATA[REPLACE ME]]></title>
+				<image src="replace/me.jpg" />
+				<slide type="image">
+					<title><![CDATA[REPLACE ME]]></title>
+					<body><![CDATA[REPLACE ME]]></body>
+					<caption><![CDATA[REPLACE ME]]></caption>
+					<image src="replace/me.jpg" />
+				</slide>
+				<!-- Add more slides! -->
+			</chapter>
+			<!-- Add more chapters! -->
+		</slideshow>
+
+
+
+
+
+
+		<slideshow mediapath="Raising A Leader/Feeding the Nation/">
+			<title><![CDATA[Feeding the Nation]]></title>
+			<body><![CDATA[REPLACE ME]]></body>
+			<buttonLabel><![CDATA[Feeding the Nation]]></buttonLabel>
+			<colour><![CDATA[0x8784cd]]></colour>
+			<chapter>
+				<title><![CDATA[REPLACE ME]]></title>
+				<image src="replace/me.jpg" />
+				<slide type="image">
+					<title><![CDATA[REPLACE ME]]></title>
+					<body><![CDATA[REPLACE ME]]></body>
+					<caption><![CDATA[REPLACE ME]]></caption>
+					<image src="replace/me.jpg" />
+				</slide>
+				<!-- Add more slides! -->
+			</chapter>
+			<!-- Add more chapters! -->
+		</slideshow>
+
+
+	</slideshows>
+</content>

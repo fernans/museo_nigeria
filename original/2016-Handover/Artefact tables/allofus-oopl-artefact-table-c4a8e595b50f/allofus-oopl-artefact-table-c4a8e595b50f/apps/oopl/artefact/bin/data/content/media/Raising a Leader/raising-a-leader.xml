@@ -1,0 +1,264 @@
+<!--
+XML content for the artefact table:
+"What Makes a Leader"
+-->
+<content>
+
+	<!-- Table title and date, these appear at the top of the table -->
+	<title><![CDATA[What Makes a Leader?]]></title>
+	<date><![CDATA[(1937 - 1975)]]></date>
+	<slideshows>
+
+		<!--
+		A slideshow represents one content section/ribbon on a table
+		Each slideshow contains a series of slides
+		mediapath tells the application where to find media for this slideshow
+		-->
+		<slideshow mediapath="Raising A Leader/Feeding the Nation/">
+			<!-- Slideshow title and body are displayed when a slide show is opened -->
+			<title><![CDATA[Feeding the Nation]]></title>
+			<body><![CDATA[From an early age Obasanjo helped his father on the farm and went with his mother to market. He learned about growing, buying and selling food.]]></body>
+			<!-- button label is used for the buttons at the bottom of the screen -->
+			<buttonLabel><![CDATA[Feeding the Nation]]></buttonLabel>
+			<colour><![CDATA[0x21a99c]]></colour>
+
+			<!--
+			Slides are divided in chapters.
+			A slideshow can have 1 - 4 chapters and no more.
+			Chapters are shown when a slideshow is opened as a way of navigating straight to their first slide
+			-->
+			<chapter>
+
+				<!-- chapter title and image are shown on the contents page when a slideshow is opened -->
+				<!-- image paths are added to the slideshow mediapath to create the full path -->
+				<title><![CDATA[Village Life]]></title>
+				<image src="Farming Methods/Nigeria1959landing.jpg" />
+				<slide type="image">
+					<title><![CDATA[Village Life]]></title>
+					<subtitle><![CDATA[]]></subtitle>
+					<keydates><![CDATA[]]></keydates>
+					<body><![CDATA[The lessons Obasanjo learned from growing up in a small faming community stayed with him all his life.]]></body>
+					<caption><![CDATA[Children play in front of a farmer's house in a typical Yoruba village, Nigeria, 1959.]]></caption>
+					<image src="Farming Methods/Nigeria1959.jpg" />
+				</slide>
+			</chapter>
+			<chapter>	
+				<title><![CDATA[A Farmer's Son]]></title>
+				<image src="Father's Story/A793landing.jpg" />
+				<slide type="image">
+					<title><![CDATA[A Farmer's Son]]></title>
+					<subtitle><![CDATA[]]></subtitle>
+					<keydates><![CDATA[]]></keydates>
+					<body><![CDATA[‘As a farmer’s son my interest in farming can be said to be hereditary.’]]></body>
+					<caption><![CDATA[The Obasanjos’ family home in the village of Ibogun-Olaogun, Ogun State.]]></caption>
+					<image src="Father's Story/A793.jpg" />
+				</slide>
+			</chapter>
+		</slideshow>
+		<slideshow mediapath="Raising A Leader/Education/">
+			<title><![CDATA[Education]]></title>
+			<body><![CDATA[Obasanjo always loved learning. He did well at school, and he considered his schooldays to be the foundation of his later career.]]></body>
+			<buttonLabel><![CDATA[Education]]></buttonLabel>
+			<colour><![CDATA[0xc0b61d]]></colour>
+			<chapter>
+				<title><![CDATA[School in Abeokuta]]></title>
+				<image src="Baptist Boys High School/A1504alanding.jpg" />
+				<slide type="image">
+					<title><![CDATA[School in Abeokuta]]></title>
+					<body><![CDATA[At the age of 15, Obasanjo gained a place at the prestigious Baptist Boys’ High School in Abeokuta, where he excelled.]]></body>
+					<caption><![CDATA[Cover of Obasanjo’s report card from the Baptist Boys’ High School, Abeokuta, 1952.]]></caption>
+					<image src="Baptist Boys High School/A1504a.jpg" />
+				</slide>
+				<slide type="image">
+					<title><![CDATA[School in Abeokuta]]></title>
+					<body><![CDATA[Education is the most important factor of breaking the cycle of poverty.’]]></body>
+					<caption><![CDATA[Obasanjo’s report card with marks for different subjects, Baptist Boys’ High School, Abeokuta, 1952.]]></caption>
+					<image src="Baptist Boys High School/A1504b.jpg" />
+				</slide>
+			</chapter>
+			<chapter>
+				<title><![CDATA[Army Training]]></title>
+				<image src="Military Training/G2landing.jpg" />
+				<slide type="image">
+					<title><![CDATA[Army Training]]></title>
+					<body><![CDATA[‘I loved adventure and the excitement of the unknown so I joined the Army.’]]></body>
+					<caption><![CDATA[Olusegun Obasanjo with 2nd Lt. Peter Young (centre) and another British solider, Kaduna in 1958.]]></caption>
+					<image src="Military Training/A1093.jpg" />
+				</slide>
+				<slide type="image">
+					<title><![CDATA[Army Training]]></title>
+					<body><![CDATA[During his army training, Obasanjo travelled outside Nigeria for the first time, meeting fellow cadets in Ghana and Britain.]]></body>
+					<caption><![CDATA[Obasanjo (centre) on his cadet training course in Teshie, Ghana, 1958.]]></caption>
+					<image src="Military Training/G2.jpg" />
+				</slide>
+			</chapter>
+		</slideshow>
+		<slideshow mediapath="Raising A Leader/Conflict Resolution/">
+			<title><![CDATA[Conflict Resolution]]></title>
+			<body><![CDATA[In the 1960s African nations were moving from colonialism to independence. This gave rise to conflicts, which the young Obasanjo experienced at first hand.]]></body>
+			<buttonLabel><![CDATA[Conflict Resolution]]></buttonLabel>
+			<colour><![CDATA[0xe87542]]></colour>
+			<chapter>
+				<title><![CDATA[The Congo Crisis]]></title>
+				<image src="Congo Crisis/120446285_10landing.jpg" />
+				<slide type="image">
+					<title><![CDATA[The Congo Crisis]]></title>
+					<body><![CDATA[Soon after the former Belgian Congo (now Democratic Republic of Congo) gained independence in June 1960, the Army mutinied and bitter regional conflict broke out.]]></body>
+					<caption><![CDATA[Members of the Liberation Army of Belgian Congo, December 1960.]]></caption>
+					<image src="Congo Crisis/104409732_10.jpg" />
+				</slide>
+				<slide type="video">
+					<title><![CDATA[The Congo Crisis]]></title>
+					<body><![CDATA[Led by Albert Kalonji, the state of South Kasai attempted to break away from the Congo.]]></body>
+					<caption><![CDATA[Demonstration in support of Albert Kalonji.]]></caption>
+					<image src="Congo Crisis/videoimage.jpg" />
+					<video src="Congo Crisis/S15030703_71388.mov" />
+				</slide>
+				<slide type="image">
+					<title><![CDATA[The Congo Crisis]]></title>
+					<body><![CDATA[Between 1960 and 1965 the Congo Crisis brought widespread violence and the deaths of more than 100,000 people.]]></body>
+					<caption><![CDATA[A riot during the Congo Crisis.]]></caption>
+					<image src="Congo Crisis/120446285_10.jpg" />
+				</slide>
+			</chapter>
+			<chapter>
+				<title><![CDATA[Obasanjo’s Peacekeeping Role]]></title>
+				<image src="Obasanjo's Peace Keeping Role/A1313.jpg" />
+				<slide type="video">
+					<title><![CDATA[Obasanjo’s Peacekeeping Role]]></title>
+					<body><![CDATA[The United Nations sent a peacekeeping force to the Congo to restore order and protect civilians from mutinous troops.]]></body>
+					<caption><![CDATA[United Nations troops arriving in the Congo, July 1960.]]></caption>
+					<image src="Obasanjo's Peace Keeping Role/videoimage.jpg" />
+					<video src="Obasanjo's Peace Keeping Role/new_FS160760008_0.mp4" />
+				</slide>
+				<slide type="image">
+					<title><![CDATA[Obasanjo’s Peacekeeping Role]]></title>
+					<body><![CDATA[‘I became an Army Officer and first saw action as a United Nations peacekeeper in the Congo.’]]></body>
+					<caption><![CDATA[Lieutenant Obasanjo on his way to the Congo, 1960.]]></caption>
+					<image src="Obasanjo's Peace Keeping Role/A1313.jpg" />
+				</slide>
+			</chapter>
+		</slideshow>
+		<slideshow mediapath="Raising A Leader/African Unity/">
+			<title><![CDATA[African Unity]]></title>
+			<body><![CDATA[Obasanjo shared the fervent hopes of his generation for a newly independent Nigeria and a new dawn in Africa.]]></body>
+			<buttonLabel><![CDATA[African Unity]]></buttonLabel>
+			<colour><![CDATA[0x3c99c5]]></colour>
+			<chapter>
+				<title><![CDATA[Nigeria's Independence]]></title>
+				<image src="Nigeria's Independence/PA-7844530landing.jpg" />
+				<slide type="image">
+					<title><![CDATA[Nigeria's Independence]]></title>
+					<body><![CDATA[Princess Alexandra of Kent reads a message from Queen Elizabeth II to mark the first day of Nigeria’s independence in October 1960.]]></body>
+					<caption><![CDATA[The Royal Pavilion, Lagos Racecourse, 1 October 1960.]]></caption>
+					<image src="Nigeria's Independence/PA-7844530.jpg" />
+				</slide>
+				<slide type="image">
+					<title><![CDATA[Nigeria's Independence]]></title>
+					<body><![CDATA[Born in Bauchi in 1912, Alahaji Sir Abubakar Tafawa Balewa originally trained as a teacher. In 1960 he was elected the first leader of an independent Nigeria.]]></body>
+					<caption><![CDATA[Prime Minister Abubakar Tafawa Balewa.]]></caption>
+					<image src="Nigeria's Independence/IPU446145.jpg" />
+				</slide>
+			</chapter>
+			<chapter>
+				<title><![CDATA[The New Nigeria]]></title>
+				<image src="Nigeria's Independence/videoimagelanding.jpg" />
+				<slide type="video">
+					<title><![CDATA[The New Nigeria]]></title>
+					<body><![CDATA[Nigeria’s independence celebrations expressed great hopes for the nation’s future and attracted world-wide interest.]]></body>
+					<caption><![CDATA[News report about ‘The New Nigeria’, October 1960.]]></caption>
+					<image src="Nigeria's Independence/videoimagenew.jpg" />
+					<video src="Nigeria's Independence/new _1_ITN-182834_new.mp4" />
+				</slide>
+			</chapter>
+			<chapter>
+				<title><![CDATA[Departure of Foreign Powers]]></title>
+				<image src="Departure of Foreign Powers/1ITN-182834landing.jpg" />
+				<slide type="video">
+					<title><![CDATA[Departure of Foreign Powers]]></title>
+					<body><![CDATA[Across Africa colonial powers were leaving, often without proper preparation. This opened the way for brutal power struggles, like those that erupted in the Congo in 1960.]]></body>
+					<caption><![CDATA[News report of refugees from the Congo arriving in Brussels.]]></caption>
+					<image src="Departure of Foreign Powers/1ITN-182834.jpg" />
+					<video src="Departure of Foreign Powers/new_2_ITN-182834_new.mp4" />
+				</slide>
+			</chapter>
+		</slideshow>
+		<slideshow mediapath="Raising A Leader/National Unity/">
+			<title><![CDATA[National Unity]]></title>
+			<body><![CDATA[Nigeria had been formed from different provinces by the British administration. After independence in 1960, the challenge was to create a unified, democratic, modern state.]]></body>
+			<buttonLabel><![CDATA[National Unity]]></buttonLabel>
+			<colour><![CDATA[0x8784cd]]></colour>
+			<chapter>
+				<title><![CDATA[A Nation of Many Regions]]></title>
+				<image src="A Nation Divided/BE060525landing.jpg" />
+				<slide type="image">
+					<title><![CDATA[A Nation of Many Regions]]></title>
+					<body><![CDATA[‘I am a Nigerian who happens to be a Yoruba man. I am not a Yoruba man who happens to be a Nigerian.’]]></body>
+					<caption><![CDATA[Nigerian regional leaders in 1962 (left to right): Ahmadu Bello (Northern), Abafemi Awolowo (Western) and Ndamdi Azikiwe (Eastern).]]></caption>
+					<image src="A Nation Divided/BE060525.jpg" />
+				</slide>
+			</chapter>
+			<chapter>
+				<title><![CDATA[Civil War Breaks Out]]></title>
+				<image src="Civil War/A293landing.jpg" />
+				<slide type="image">
+					<title><![CDATA[Civil War Breaks Out]]></title>
+					<body><![CDATA[In 1967 ethnic tensions in Nigeria led to the South West region breaking away under the name Biafra. This triggered civil war.]]></body>
+					<caption><![CDATA[Map of Nigeria with shaded area showing the Republic of Biafra.]]></caption>
+					<image src="Civil War/i39.jpg" />
+				</slide>
+				<slide type="image">
+					<title><![CDATA[Civil War Breaks Out]]></title>
+					<body><![CDATA[The Biafran national anthem was ‘Land of the Rising Sun’. The rising sun symbolised the hopes of a new-born nation.  ]]></body>
+					<caption><![CDATA[Flag of the Republic of Biafra, 1967–70.]]></caption>
+					<image src="Civil War/A292.jpg" />
+				</slide>
+				<slide type="image">
+					<title><![CDATA[Civil War Breaks Out]]></title>
+					<body><![CDATA[General Odumegwu Ojukwu was the Biafran leader. He gave a speech in Ahiara, setting out the principles of Biafran secession from Nigeria.]]></body>
+					<caption><![CDATA[Cover of the Ahiara Declaration, 1967.]]></caption>
+					<image src="Civil War/A293.jpg" />
+				</slide>
+				<slide type="image">
+					<title><![CDATA[Civil War Breaks Out]]></title>
+					<body><![CDATA[The Republic of Biafra established its own currency, based on the Biafran pound. The first notes were printed in January 1968.]]></body>
+					<caption><![CDATA[A 5 shilling note issued by the Bank of Biafra (worth a quarter of a Biafran pound]]></caption>
+					<image src="Civil War/A547(B).jpg" />
+				</slide>
+			</chapter>
+			<chapter>
+				<title><![CDATA[The Horror of War]]></title>
+				<image src="Operation Tailwind/12B0103FA0landing.jpg" />
+				<slide type="video">
+					<title><![CDATA[The Horror of War]]></title>
+					<body><![CDATA[‘The greatest horror in the world is to witness and participate in military combat.’]]></body>
+					<caption><![CDATA[BBC television documentary about the civil war in Nigeria.]]></caption>
+					<image src="Operation Tailwind/12B0103FA0.jpg" />
+					<video src="Operation Tailwind/new_2B0103FA0_s01_mc-ovzc,wmbb_1.mp4" />
+				</slide>
+			</chapter>
+			<chapter>
+				<title><![CDATA['We fought to unite']]></title>
+				<image src="Operation Tailwind/A258landing.jpg" />
+				<slide type="image">
+					<title><![CDATA['We fought to unite']]></title>
+					<body><![CDATA[‘We fought to unite, build and reconcile which meant minimum damage and minimum destruction and yet with the imperative of winning the war.’]]></body>
+					<caption><![CDATA[Obasanjo in camouflage uniform, inspecting frontline troops, c.1969–70.]]></caption>
+					<image src="Operation Tailwind/A258.jpg" />
+				</slide>
+				<slide type="image">
+					<title><![CDATA[Reconstruction and Reconciliation]]></title>
+					<body><![CDATA[It was Brigadier Obasanjo (centre right) who received the Biafran surrender in January 1970.]]></body>
+					<caption><![CDATA[Article about the Nigerian Civil War in Sunday Tribune, 17 September 1978.]]></caption>
+					<image src="Reconstruction and reconciliation/G310-300ppi;350mm.jpg" />
+				</slide>
+				<slide type="image">
+					<title><![CDATA[Reconstruction and Reconciliation]]></title>
+					<body><![CDATA[As part of effort to restore national unity after the civil war, Obasanjo organised the reconstruction of war-damaged buildings and bridges.]]></body>
+					<caption><![CDATA[> ‘Why Nigerian Soldiers Do Reconstruction Work’, article in Morning Post, 6 June 1972.]]></caption>
+					<image src="Reconstruction and reconciliation/A612.jpg" />
+				</slide>
+			</chapter>
+		</slideshow>
+	</slideshows>
+</content>

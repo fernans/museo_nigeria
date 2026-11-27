@@ -1,0 +1,25 @@
+<Widget>
+    <Kind>17</Kind>
+    <Name>OF_LOG_VERBOSE</Name>
+    <Value>0</Value>
+</Widget>
+<Widget>
+    <Kind>17</Kind>
+    <Name>OF_LOG_NOTICE</Name>
+    <Value>0</Value>
+</Widget>
+<Widget>
+    <Kind>17</Kind>
+    <Name>OF_LOG_ERROR</Name>
+    <Value>0</Value>
+</Widget>
+<Widget>
+    <Kind>25</Kind>
+    <Name>timeout</Name>
+    <Value>30.000007629</Value>
+</Widget>
+<Widget>
+    <Kind>25</Kind>
+    <Name>remaining</Name>
+    <Value>40.445003510</Value>
+</Widget>

@@ -1,0 +1,805 @@
+@font-face {
+  font-family: 'AGBkStencil';
+  src: url('../fonts/AG_Book_Stencil.ttf') format('truetype');
+  font-weight: normal;
+  font-style: normal;
+}
+
+body,
+html {
+    width: 100%;
+    height: 100%;
+    margin: 0;
+    padding: 0;
+    font-family: 'Helvetica', sans-serif;
+    font-weight: bold;
+    color: #333333;
+    overflow: hidden;
+}
+
+body {
+    background-image: url('../img/background/paper.png');
+    background-repeat: no-repeat;
+    background-size: cover;
+}
+
+
+#userScore {
+    width: 100%;
+
+    color: white;
+    float: left;
+    position: relative;
+    margin:30px 0 0 20px;
+
+    .currency {
+        float: left;
+        width: 53px;
+        margin-left: 20px;
+        margin-right: -10px;
+    }
+
+    .score{
+        float: left;
+        .number{
+            width: 50px;
+            height: 80px;
+            font-family: 'AGBkStencil', sans-serif;
+            font-weight: normal;
+            font-size: 55px;
+            text-align: center;
+            background-image: url('../img/score_bg.png');
+            background-repeat: no-repeat;
+            display: block;
+            float: left;
+            padding-top: 0;
+            padding-left: 1px;
+            margin-right: -8px;
+        }
+    }
+}
+
+#questionCount {
+  position: absolute;
+  top: 50px;
+  right:30px;
+  line-height: .4;
+  width: 100px;
+  text-align: center;
+  font-family: 'AGBkStencil', sans-serif;
+  font-weight: normal;
+  font-size: 55px;
+
+  p {
+    margin : 0;
+    padding: 0;
+  }
+
+  span {
+    font-size: 18px;
+  }
+}
+
+#intro {
+  position: absolute;
+  z-index: 100;
+  width:100%;
+  height: 100%;
+
+    .sign {
+        width: 100%;
+        height: 100%;
+        float: left;
+
+        .pannel {
+            height: 80%;
+            position: fixed;
+            bottom: 0;
+            left: 15%;
+        }
+
+        #play {
+            position: fixed;
+            bottom: 20%;
+            left: 25%; 
+
+        }
+    }
+}
+
+#rules {
+    position: absolute;
+    z-index: 200;
+    width:100%;
+    height: 100%;
+
+    .sign {
+    width: 100%;
+    height: 100%;
+    float: left;
+
+    .pannel {
+        height: 80%;
+        position: fixed;
+        bottom: 0;
+        right: 15%;
+    }
+
+    #continue {
+        position: fixed;
+        bottom: 18%;
+        right: 9%;
+
+        img {
+            width: 85%;
+        } 
+    }
+  }
+}
+
+#questionContainer {
+  position: absolute;
+  top: 0;
+  width: 100%;
+  height: 100%;
+  margin: 0;
+  padding: 0;
+  background-image: url('../img/background/overlay.png');
+  background-repeat: no-repeat;
+  background-size: cover;
+  z-index: 0;
+  overflow: hidden;
+}
+
+#question {
+  background-image: url('../img/question_bg.png');
+  background-repeat: no-repeat;
+  background-size: 100%;
+  width: 1060px;
+  height: 238px;
+  margin: 0 auto;
+}
+
+#question p {
+  width: 980px;  
+  margin: 0;
+  padding: 30px 0 0 40px;
+
+  &.question {
+    font-size: 40px;
+    padding: 10px 0 0 40px;
+  }
+
+  &.title {
+    color: #707070;
+    font-family: 'AGBkStencil', sans-serif;
+    font-weight: normal;
+    font-size: 35px;
+    padding: 30px 0 0 40px;
+  }
+}
+
+.answers{
+  width: 1582px;
+  margin: 10px auto;
+
+  .answer {
+
+    background-image: url('../img/bg_answer.png');
+    width: 494px;
+    height: 534px;
+    float: left;
+
+    span {
+      padding: 20px 0 0 38px;
+      width:420px;
+      height: 50px;
+      display: block;
+      font-size: 28px;
+      text-align: center;
+      line-height: 1.2;
+    }
+
+    &.pos0{
+        -webkit-transform:rotate(-10deg);
+        margin: 45px 30px 0 0;
+    }
+
+    &.pos2{
+        -webkit-transform:rotate(10deg);
+        margin: 45px 0 0 30px;
+    }
+
+    .image {
+      width: 420px;
+      height: 313px;
+      background-size: cover;
+      background-repeat: no-repeat;
+      margin: 40px 0 0 37px;
+
+    }
+  }
+
+  &.answers_Q0 {
+
+    .ans0 {
+
+      .image {
+        background-image: url('../img/answers/Q0_0.jpg'); 
+      }
+    }
+
+    .ans1 {
+       .image {
+        background-image: url('../img/answers/Q0_1.jpg'); 
+      }
+    }
+
+    .ans2 {
+       .image {
+        background-image: url('../img/answers/Q0_2.jpg'); 
+      }
+    }
+  }
+
+  &.answers_Q1 {
+
+    .ans0 {
+
+      .image {
+        background-image: url('../img/answers/Q1_0.jpg'); 
+      }
+    }
+
+    .ans1 {
+       .image {
+        background-image: url('../img/answers/Q1_1.jpg'); 
+      }
+    }
+
+    .ans2 {
+       .image {
+        background-image: url('../img/answers/Q1_2.jpg'); 
+      }
+    }
+  }
+
+  &.answers_Q2 {
+
+    .ans0 {
+
+      .image {
+        background-image: url('../img/answers/Q2_0.jpg'); 
+      }
+    }
+
+    .ans1 {
+       .image {
+        background-image: url('../img/answers/Q2_1.jpg'); 
+      }
+    }
+
+    .ans2 {
+       .image {
+        background-image: url('../img/answers/Q2_2.jpg'); 
+      }
+    }
+  }
+
+  &.answers_Q3 {
+
+    .ans0 {
+
+      .image {
+        background-image: url('../img/answers/Q3_0.jpg'); 
+      }
+    }
+
+    .ans1 {
+       .image {
+        background-image: url('../img/answers/Q3_1.jpg'); 
+      }
+    }
+
+    .ans2 {
+       .image {
+        background-image: url('../img/answers/Q3_2.jpg'); 
+      }
+    }
+  }
+
+  &.answers_Q4 {
+
+    .ans0 {
+
+      .image {
+        background-image: url('../img/answers/Q4_0.jpg'); 
+      }
+    }
+
+    .ans1 {
+       .image {
+        background-image: url('../img/answers/Q4_1.jpg'); 
+      }
+    }
+
+    .ans2 {
+       .image {
+        background-image: url('../img/answers/Q4_2.jpg'); 
+      }
+    }
+  }
+
+  &.answers_Q5 {
+
+    .ans0 {
+
+      .image {
+        background-image: url('../img/answers/Q5_0.jpg'); 
+      }
+    }
+
+    .ans1 {
+       .image {
+        background-image: url('../img/answers/Q5_1.jpg'); 
+      }
+    }
+
+    .ans2 {
+       .image {
+        background-image: url('../img/answers/Q5_2.jpg'); 
+      }
+    }
+  }
+
+  &.answers_Q6 {
+
+    .ans0 {
+
+      .image {
+        background-image: url('../img/answers/Q6_0.jpg'); 
+      }
+    }
+
+    .ans1 {
+       .image {
+        background-image: url('../img/answers/Q6_1.jpg'); 
+      }
+    }
+
+    .ans2 {
+       .image {
+        background-image: url('../img/answers/Q6_2.jpg'); 
+      }
+    }
+  }
+
+  &.answers_Q7 {
+
+    .ans0 {
+
+      .image {
+        background-image: url('../img/answers/Q7_0.jpg'); 
+      }
+    }
+
+    .ans1 {
+       .image {
+        background-image: url('../img/answers/Q7_1.jpg'); 
+      }
+    }
+
+    .ans2 {
+       .image {
+        background-image: url('../img/answers/Q7_2.jpg'); 
+      }
+    }
+  }
+
+  &.answers_Q8 {
+
+    .ans0 {
+
+      .image {
+        background-image: url('../img/answers/Q8_0.jpg'); 
+      }
+    }
+
+    .ans1 {
+       .image {
+        background-image: url('../img/answers/Q8_1.jpg'); 
+      }
+    }
+
+    .ans2 {
+       .image {
+        background-image: url('../img/answers/Q8_2.jpg'); 
+      }
+    }
+  }
+}
+
+.choice {
+  background-image: url('../img/bg_answer.png');
+  width: 720px;
+  height: 778px;
+  background-size: cover;
+  margin: 0 auto;
+  position: relative;
+
+  span {
+    float: left;
+    width: 580px;
+    margin: 35px 0 0 70px;
+    font-size: 35px;
+    text-align: center;
+    line-height: 1.1;
+  }
+
+  &.incorrect {
+    .points {
+        background-image: url('../img/points_remove.png'); 
+    }
+  }
+
+  &.correct {
+    .points {
+        background-image: url('../img/points_add.png'); 
+    }
+  }
+
+  .points {
+    width: 430px;
+    height: 113px;
+    background-repeat: no-repeat;
+    background-size: cover;
+    position:absolute;
+    left: 145px;
+    top: 415px;
+  }
+
+  .image {
+    width: 620px;
+    height: 462px;
+    background-size: cover;
+    background-repeat: no-repeat;
+    float: left;
+    margin: 50px 0 0 50px;
+
+    &.Q_0{
+
+        &.ans0 {
+            background-image: url('../img/choice/Q0_0.jpg');
+        }
+
+        &.ans1 {
+            background-image: url('../img/choice/Q0_1.jpg');
+        }
+
+        &.ans2 {
+            background-image: url('../img/choice/Q0_2.jpg');
+        }
+    }
+
+     &.Q_1{
+
+        &.ans0 {
+            background-image: url('../img/choice/Q1_0.jpg');
+        }
+
+        &.ans1 {
+            background-image: url('../img/choice/Q1_1.jpg');
+        }
+
+        &.ans2 {
+            background-image: url('../img/choice/Q1_2.jpg');
+        }
+    } 
+
+     &.Q_2{
+
+        &.ans0 {
+            background-image: url('../img/choice/Q2_0.jpg');
+        }
+
+        &.ans1 {
+            background-image: url('../img/choice/Q2_1.jpg');
+        }
+
+        &.ans2 {
+            background-image: url('../img/choice/Q2_2.jpg');
+        }
+    } 
+
+     &.Q_3{
+
+        &.ans0 {
+            background-image: url('../img/choice/Q3_0.jpg');
+        }
+
+        &.ans1 {
+            background-image: url('../img/choice/Q3_1.jpg');
+        }
+
+        &.ans2 {
+            background-image: url('../img/choice/Q3_2.jpg');
+        }
+    } 
+
+     &.Q_4{
+
+        &.ans0 {
+            background-image: url('../img/choice/Q4_0.jpg');
+        }
+
+        &.ans1 {
+            background-image: url('../img/choice/Q4_1.jpg');
+        }
+
+        &.ans2 {
+            background-image: url('../img/choice/Q4_2.jpg');
+        }
+    } 
+
+     &.Q_5{
+
+        &.ans0 {
+            background-image: url('../img/choice/Q5_0.jpg');
+        }
+
+        &.ans1 {
+            background-image: url('../img/choice/Q5_1.jpg');
+        }
+
+        &.ans2 {
+            background-image: url('../img/choice/Q5_2.jpg');
+        }
+    }
+
+    &.Q_6{
+
+        &.ans0 {
+            background-image: url('../img/choice/Q6_0.jpg');
+        }
+
+        &.ans1 {
+            background-image: url('../img/choice/Q6_1.jpg');
+        }
+
+        &.ans2 {
+            background-image: url('../img/choice/Q6_2.jpg');
+        }
+    }  
+
+    &.Q_7{
+
+        &.ans0 {
+            background-image: url('../img/choice/Q7_0.jpg');
+        }
+
+        &.ans1 {
+            background-image: url('../img/choice/Q7_1.jpg');
+        }
+
+        &.ans2 {
+            background-image: url('../img/choice/Q7_2.jpg');
+        }
+    }  
+
+    &.Q_8{
+
+        &.ans0 {
+            background-image: url('../img/choice/Q8_0.jpg');
+        }
+
+        &.ans1 {
+            background-image: url('../img/choice/Q8_1.jpg');
+        }
+
+        &.ans2 {
+            background-image: url('../img/choice/Q8_2.jpg');
+        }
+    }    
+
+  }
+}
+
+#next {
+    position: absolute;
+    right:30px;
+    bottom: 80px;
+
+    img{
+        width: 100%;    
+    }  
+}
+
+#restart {
+    position: absolute;
+    left:30px;
+    bottom: 0;
+}
+
+
+#replay {
+  position: absolute;
+  right: 10%;
+  top: 55%;
+
+  img {
+    width: 80%;
+  }
+}
+
+#results {
+    width:100%;
+    height: 100%;
+    float: left;
+    position: absolute;
+    background-image: url('../img/background/overlay.png');
+    background-repeat: no-repeat;
+    background-size: cover;
+
+    .container{
+        width: 1200px;
+        height: 500px;
+        margin: 150px auto;
+
+        background-image: url('../img/bg_end.png');
+        background-repeat: no-repeat;      
+    }
+
+    .result-img {
+        float: left;
+        margin: 80px 0 0 20px;
+    }
+
+    p {
+        margin-bottom: 0;
+        font-size: 32px;
+        float: right;
+        width: 640px;
+        padding: 0 10px;
+        margin-right:30px;
+    }
+
+    .title {
+        color: #721400;
+        font-family: 'AGBkStencil', sans-serif;
+        font-weight: normal;
+        font-size: 70px;
+        margin-bottom: 0;
+    }
+}
+
+.coins{
+  width: 300px;
+  height: 50px;
+  position: absolute;
+  top: 40px;
+  left: 20px;
+
+  .coin{
+    float: left;
+  }
+}
+
+#background {
+    position: absolute;
+    z-index: 0;
+    width:100%;
+    height: 100%;
+    overflow: hidden;
+
+    .landscape {
+        width: 100%;
+        position: absolute;
+        bottom: 0;
+    }
+
+    .landscape-intro {
+        width: 100%;
+        position: absolute;
+        bottom: 0;
+    }
+
+    .mountains{
+        width: 60%;
+        position: absolute;
+        right:0;
+        bottom: 315px;
+    }
+
+    .road {
+        position: absolute;
+        bottom: 0;
+        width: 100%;
+    }
+
+    .sky{
+        max-height: 510px;
+        overflow: hidden;
+    }
+
+    .moon {
+        position: absolute;
+        bottom:280px;
+        left: 0;
+    }
+
+    .farm {
+        position: absolute;
+        bottom: 450px;
+        left: 20px;
+
+        .base {
+            position: absolute;
+            width:100%;
+            z-index: 2;
+        }
+
+        .wheel {
+            position: absolute;
+            top: -60px;
+            left:446px;
+        }
+
+        .smoke{
+            position: absolute;
+            top: -10px;
+            left: 318px;
+            z-index : 1;
+        }
+
+        .truck{
+          position: absolute;
+          top: -10px;
+          left: 318px;
+          z-index: 300;
+        }
+
+        .items {
+          position: absolute;
+          z-index: 200;
+
+          div {
+            position: absolute;
+            &.chicken-shed {
+              z-index: 210;
+            }
+
+            &.fertilizer {
+              z-index: 220;
+            }
+
+            &.silo {
+              z-index: 230;
+            }
+
+            &.feed {
+              z-index: 240;
+            }
+
+            &.dog-house {
+              z-index: 250;
+            }
+
+            &.fence {
+              z-index: 260;
+            }    
+
+            &.automatic-feeder {
+              z-index: 270;
+            }
+
+            &.tools {
+              z-index: 280;
+            } 
+
+            &.tractor {
+              z-index: 301;
+            }
+          }
+        }
+    }
+}

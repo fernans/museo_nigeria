@@ -1,0 +1,192 @@
+<!--
+XML content for the artefact table:
+"Democratic President"
+-->
+<content>
+	<title><![CDATA[Democratic President]]></title>
+	<date><![CDATA[(1999-2003)]]></date>
+	<slideshows>
+		<slideshow mediapath="Democratic President/Health/">
+			<title><![CDATA[Health]]></title>
+			<body><![CDATA[Among the problems Obasanjo inherited on becoming President in 1999 was the poor state of healthcare in Nigeria. He launched a series of initiatives to improve the situation.]]></body>
+			<buttonLabel><![CDATA[Health]]></buttonLabel>
+			<colour><![CDATA[0x21a99c]]></colour>
+			<chapter>
+				<title><![CDATA[The Healthcare Crisis]]></title>
+				<image src="Health system 1999/ARXYN3landing.jpg" />
+				<slide type="image">
+					<title><![CDATA[The Healthcare Crisis]]></title>
+					<subtitle><![CDATA[]]></subtitle>
+					<keydates><![CDATA[]]></keydates>
+					<body><![CDATA[Years of neglect by military rulers meant that when Obasanjo became president in 1999 Nigeria’s healthcare was amongst the worst in the world.]]></body>
+					<caption><![CDATA[AIDS clinic in Lagos, 2006.]]></caption>
+					<image src="Health system 1999/ARXYN3.jpg" />
+				</slide>
+			</chapter>
+			<chapter>
+				<title><![CDATA[Putting Healthcare First]]></title>
+				<image src="Health system 1999/PA-2812947landing.jpg" />	
+				<slide type="image">
+					<title><![CDATA[Putting Healthcare First]]></title>
+					<subtitle><![CDATA[]]></subtitle>
+					<keydates><![CDATA[]]></keydates>
+					<body><![CDATA[Obasanjo’s democratic regime was determined to end the neglect of healthcare. Federal expenditure on healthcare more than doubled.]]></body>
+					<caption><![CDATA[Administering polio vaccine to a child in a poor area of Lagos, 2004.]]></caption>
+					<image src="Health system 1999/PA-2812947.jpg" />
+				</slide>
+			</chapter>
+			<chapter>
+				<title><![CDATA[Fighting Polio]]></title>
+				<image src="Primary healthcare/RTRBAR8landing.jpg"/>
+				<slide type="image">
+					<title><![CDATA[Fighting Polio]]></title>
+					<body><![CDATA[> In 2005 Nigeria launched the third round of the National Immunisation Campaigns aimed at eradicating polio.]]></body>
+					<caption><![CDATA[A healthworker immunises a four-year-old boy at Ilashe island, near Lagos, 2005.]]></caption>
+					<image src="Primary healthcare/RTRBAR8.jpg" />
+				</slide>	
+				<slide type="image">
+					<title><![CDATA[Promoting Immunisation]]></title>
+					<body><![CDATA[A mother waits with her child on her back for immunisation. A poster beside her promotes the national immunisation programme.]]></body>
+					<caption><![CDATA[An immunisation station in a village north of Abuja, 2005.]]></caption>
+					<image src="Primary healthcare/PA2667652.jpg" />
+				</slide>
+			</chapter>
+			<chapter>
+				<title><![CDATA[Tackling AIDS]]></title>
+				<image src="AIDS/RTR1JWQOlanding.jpg" />
+				<slide type="image">
+					<title><![CDATA[Health AIDS, Abuja 2006]]></title>
+					<body><![CDATA[Obasanjo appointed a presidential committee on AIDS. In 2002 he launched a programme to treat 170,000 AIDS patients by 2007. ]]></body>
+					<caption><![CDATA[A campaign for increased AIDS awareness in Abuja, World AIDS Day, December 2006.]]></caption>
+					<image src="AIDS/RTR1JWQO.jpg" />
+				</slide>
+			</chapter>
+		</slideshow>
+		<slideshow mediapath="Democratic President/African Unity/">
+			<title><![CDATA[African Unity]]></title>
+			<body><![CDATA[As one of Africa’s most influential statesmen, Obasanjo took a lead in establishing the African Union and working towards the goals of peace, security and development in the continent.]]></body>
+			<buttonLabel><![CDATA[African Unity]]></buttonLabel>
+			<colour><![CDATA[0xc0b61d]]></colour>
+			<chapter>
+				<title><![CDATA[Peace, Security, Development]]></title>
+				<image src="Call for reform/1DVD30012001landing.jpg" />
+				<slide type="video">
+					<title><![CDATA[Peace, Security, Development]]></title>
+					<body><![CDATA[’Our continent has lagged behind in the pursuit of peace, security and development. Indeed … the challenges, which Africa faces in this new millennium, revolve around these critical issues.’]]></body>
+					<caption><![CDATA[African leaders at the World Economic Forum, January 2001.]]></caption>
+					<image src="Call for reform/1DVD30012001.jpg" />
+					<video src="Call for reform/new_DVD30012001.mp4" />
+				</slide>
+			</chapter>
+			<chapter>
+				<title><![CDATA[The African Union]]></title>
+				<image src="Creation of African Unity/1DVD18072002landing.jpg" />
+				<slide type="video">
+					<title><![CDATA[The African Union]]></title>
+					<body><![CDATA[The African Union (AU) was launched at Durban on 9 July 2002. Obasanjo served as the AU’s chairperson between 2004 and 2006.]]></body>
+					<caption><![CDATA[African leaders at the first summit of the African Union, July 2002.]]></caption>
+					<image src="Creation of African Unity/1DVD18072002.jpg" />
+					<video src="Creation of African Unity/DVD18072002.mp4" />
+				</slide>
+			</chapter>
+		</slideshow>
+		<slideshow mediapath="Democratic President/National Unity/">
+			<title><![CDATA[National Unity]]></title>
+			<body><![CDATA[The restoration of democracy did not solve all of Nigeria’s problems. President Obasanjo was keenly aware of the need to resolve tensions within the nation and to listen to the different sides of disputes.]]></body>
+			<buttonLabel><![CDATA[National Unity]]></buttonLabel>
+			<colour><![CDATA[0xe87542]]></colour>
+			<chapter>
+				<title><![CDATA[Democracy Returns]]></title>
+				<image src="Difficult transition to democracy/1DVD27021999landing.jpg" />
+				<slide type="video">
+					<title><![CDATA[Democracy Returns]]></title>
+					<body><![CDATA[The rebirth of Nigerian democracy in 1999 was a time of both celebration and upheaval. Years of misrule had undermined the nation, but there was great optimism.]]></body>
+					<caption><![CDATA[People vote in 1999 election and talk about their hopes and concerns.]]></caption>
+					<image src="Difficult transition to democracy/1DVD27021999.jpg" />
+					<video src="Difficult transition to democracy/DVD27021999.mp4" />
+				</slide>		
+			</chapter>
+			<chapter>
+				<title><![CDATA[Unity or Division?]]></title>
+				<image src="Difficult transition to democracy/RTRS0UXlanding.jpg" />
+				<slide type="image">
+					<title><![CDATA[Unity or Division?]]></title>
+					<body><![CDATA[‘When we came into office in 1999 the challenge was how to hold Nigeria together, the Nigerian State was unsteady, uncertain, weak and badly deligitimated.’]]></body>
+					<caption><![CDATA[Houses burn in the Ajengule slum in Lagos after two days of ethnic clashes, November 1999.]]></caption>
+					<image src="Difficult transition to democracy/RTRS0UX.jpg" />
+				</slide>
+   				<slide type="video">
+					<title><![CDATA[Unity or Division?]]></title>
+					<body><![CDATA[Violence was often motivated by ethnic divisons. Obasanjo, however, was determined that Nigeria should remain united.]]></body>
+					<caption><![CDATA[Obasanjo inspects the devastation left by rioting in Kano, October 2001.]]></caption>
+					<image src="Call for secession/videoimage.jpg" />
+					<video src="Call for secession/DVD16102001.mp4" />
+				</slide>
+				<slide type="image">
+					<title><![CDATA[Unity or Division?]]></title>
+					<body><![CDATA[In the 1980s there were calls for the break-up of Nigeria. Obasanjo believed that a unified, democratic nation offered the best security for Nigerians.]]></body>
+					<caption><![CDATA[‘Let Peace Reign in Nigeria’ poster.]]></caption>
+					<image src="Call for secession/RTRLSLE.jpg" />
+				</slide>		
+			</chapter>
+			<chapter>
+				<title><![CDATA[Healing Wounds]]></title>
+				<image src="Truth and reconciliation/RTRBF84landing.jpg" />
+				<slide type="image">
+					<title><![CDATA[Healing Wounds]]></title>
+					<body><![CDATA[To heal the wounds inflicted under military dictatorship, Obasanjo set up the Human Rights Violation Investigation Commission in 1999, chaired by Chukwudifu Oputa.]]></body>
+					<caption><![CDATA[Chukwudifu Oputa, at an interview in Enugu, May 2001.]]></caption>
+					<image src="Truth and reconciliation/RTXKHA2.jpg" />
+				</slide>
+				<slide type="image">
+					<title><![CDATA[Healing Wounds]]></title>
+					<body><![CDATA[The Human Rights Violation Investigation Commission has the power to call even senior politicians, generals and other leading figures as witnesses.]]></body>
+					<caption><![CDATA[Former Police Commissioner Tsav appears before the Human Rights Violation Investigation Commission in Lagos, November 2000.]]></caption>
+					<image src="Truth and reconciliation/RTRBF84.jpg" />
+				</slide>
+			</chapter>
+			<chapter>
+				<title><![CDATA[The Sharia Question]]></title>
+				<image src="Sharia Law/RTREOKNlanding.jpg" />
+				<slide type="image">
+					<title><![CDATA[The Sharia Question]]></title>
+					<body><![CDATA[Sharia is the moral code and religious law of Islam. Some people feared that the implementation of Sharia law in the North would split Nigeria.]]></body>
+					<caption><![CDATA[A sign outside the Higher Sharia Court in Gusau, Zamfara State.]]></caption>
+					<image src="Sharia Law/RTREOKN.jpg" />
+				</slide>
+				<slide type="image">
+					<title><![CDATA[The Sharia Question]]></title>
+					<body><![CDATA[Obasanjo’s willingness to discuss Sharia and his sensitive approach to the issue helped to reduce the risk of conflict.]]></body>
+					<caption><![CDATA[Obasanjo (right) meets with Muslim traditional leaders in Kano, October 2001.]]></caption>
+					<image src="Sharia Law/PA-17318465.jpg" />
+				</slide>	
+			</chapter>		
+		</slideshow>
+		<slideshow mediapath="Democratic President/Food/">
+			<title><![CDATA[Feeding the Nation]]></title>
+			<body><![CDATA[With his farming experience, Obasanjo was well placed to address the problems of food production. By supporting agriculture, he ended Nigeria’s over-dependence on imported food.]]></body>
+			<buttonLabel><![CDATA[Food]]></buttonLabel>
+			<colour><![CDATA[0x3c99c5]]></colour>
+			<chapter>
+				<title><![CDATA[Reliance on Imports]]></title>
+				<image src="Relying on imports/A2JEX8landing.jpg" />
+				<slide type="image">
+					<title><![CDATA[Reliance on Imports]]></title>
+					<body><![CDATA[When Obasanjo became president in 1999, Nigerian agriculture faced many problems. Large quantities of basic foodstuffs had to be imported.]]></body>
+					<caption><![CDATA[Imported food being unloaded at Onne port.]]></caption>
+					<image src="Relying on imports/A2JEX8.jpg" />
+				</slide>
+			</chapter>
+			<chapter>
+				<title><![CDATA[Boosting Food Production]]></title>
+				<image src="Mass production of cassava/RTXQXHKlanding.jpg" />
+				<slide type="image">
+					<title><![CDATA[Boosting Food Production]]></title>
+					<body><![CDATA[Obasanjo’s N50 billion Presidential Initiative on Cassava boosted food production. By 2007 cassava had become one of Nigeria’s most important crops.]]></body>
+					<caption><![CDATA[Packing cassava, Shonga, 2012.]]></caption>
+					<image src="Mass production of cassava/RTXQXHK.jpg" />
+				</slide>
+			</chapter>	
+		</slideshow>
+	</slideshows>
+</content>		

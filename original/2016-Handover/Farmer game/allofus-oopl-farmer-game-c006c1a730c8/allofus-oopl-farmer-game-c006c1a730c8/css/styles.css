@@ -1,0 +1,554 @@
+@font-face {
+  font-family: 'AGBkStencil';
+  src: url('../fonts/AG_Book_Stencil.ttf') format('truetype');
+  font-weight: normal;
+  font-style: normal;
+}
+body,
+html {
+  width: 100%;
+  height: 100%;
+  margin: 0;
+  padding: 0;
+  font-family: 'Helvetica', sans-serif;
+  font-weight: bold;
+  color: #333333;
+  overflow: hidden;
+}
+body {
+  background-image: url('../img/background/paper.png');
+  background-repeat: no-repeat;
+  background-size: cover;
+}
+#userScore {
+  width: 100%;
+  color: white;
+  float: left;
+  position: relative;
+  margin: 30px 0 0 20px;
+}
+#userScore .currency {
+  float: left;
+  width: 53px;
+  margin-left: 20px;
+  margin-right: -10px;
+}
+#userScore .score {
+  float: left;
+}
+#userScore .score .number {
+  width: 50px;
+  height: 80px;
+  font-family: 'AGBkStencil', sans-serif;
+  font-weight: normal;
+  font-size: 55px;
+  text-align: center;
+  background-image: url('../img/score_bg.png');
+  background-repeat: no-repeat;
+  display: block;
+  float: left;
+  padding-top: 0;
+  padding-left: 1px;
+  margin-right: -8px;
+}
+#questionCount {
+  position: absolute;
+  top: 50px;
+  right: 30px;
+  line-height: .4;
+  width: 100px;
+  text-align: center;
+  font-family: 'AGBkStencil', sans-serif;
+  font-weight: normal;
+  font-size: 55px;
+}
+#questionCount p {
+  margin: 0;
+  padding: 0;
+}
+#questionCount span {
+  font-size: 18px;
+}
+#intro {
+  position: absolute;
+  z-index: 100;
+  width: 100%;
+  height: 100%;
+}
+#intro .sign {
+  width: 100%;
+  height: 100%;
+  float: left;
+}
+#intro .sign .pannel {
+  height: 80%;
+  position: fixed;
+  bottom: 0;
+  left: 15%;
+}
+#intro .sign #play {
+  position: fixed;
+  bottom: 20%;
+  left: 25%;
+}
+#rules {
+  position: absolute;
+  z-index: 200;
+  width: 100%;
+  height: 100%;
+}
+#rules .sign {
+  width: 100%;
+  height: 100%;
+  float: left;
+}
+#rules .sign .pannel {
+  height: 80%;
+  position: fixed;
+  bottom: 0;
+  right: 15%;
+}
+#rules .sign #continue {
+  position: fixed;
+  bottom: 18%;
+  right: 9%;
+}
+#rules .sign #continue img {
+  width: 85%;
+}
+#questionContainer {
+  position: absolute;
+  top: 0;
+  width: 100%;
+  height: 100%;
+  margin: 0;
+  padding: 0;
+  background-image: url('../img/background/overlay.png');
+  background-repeat: no-repeat;
+  background-size: cover;
+  z-index: 0;
+  overflow: hidden;
+}
+#question {
+  background-image: url('../img/question_bg.png');
+  background-repeat: no-repeat;
+  background-size: 100%;
+  width: 1060px;
+  height: 238px;
+  margin: 0 auto;
+}
+#question p {
+  width: 980px;
+  margin: 0;
+  padding: 30px 0 0 40px;
+}
+#question p.question {
+  font-size: 40px;
+  padding: 10px 0 0 40px;
+}
+#question p.title {
+  color: #707070;
+  font-family: 'AGBkStencil', sans-serif;
+  font-weight: normal;
+  font-size: 35px;
+  padding: 30px 0 0 40px;
+}
+.answers {
+  width: 1582px;
+  margin: 10px auto;
+}
+.answers .answer {
+  background-image: url('../img/bg_answer.png');
+  width: 494px;
+  height: 534px;
+  float: left;
+}
+.answers .answer span {
+  padding: 20px 0 0 38px;
+  width: 420px;
+  height: 50px;
+  display: block;
+  font-size: 28px;
+  text-align: center;
+  line-height: 1.2;
+}
+.answers .answer.pos0 {
+  -webkit-transform: rotate(-10deg);
+  margin: 45px 30px 0 0;
+}
+.answers .answer.pos2 {
+  -webkit-transform: rotate(10deg);
+  margin: 45px 0 0 30px;
+}
+.answers .answer .image {
+  width: 420px;
+  height: 313px;
+  background-size: cover;
+  background-repeat: no-repeat;
+  margin: 40px 0 0 37px;
+}
+.answers.answers_Q0 .ans0 .image {
+  background-image: url('../img/answers/Q0_0.jpg');
+}
+.answers.answers_Q0 .ans1 .image {
+  background-image: url('../img/answers/Q0_1.jpg');
+}
+.answers.answers_Q0 .ans2 .image {
+  background-image: url('../img/answers/Q0_2.jpg');
+}
+.answers.answers_Q1 .ans0 .image {
+  background-image: url('../img/answers/Q1_0.jpg');
+}
+.answers.answers_Q1 .ans1 .image {
+  background-image: url('../img/answers/Q1_1.jpg');
+}
+.answers.answers_Q1 .ans2 .image {
+  background-image: url('../img/answers/Q1_2.jpg');
+}
+.answers.answers_Q2 .ans0 .image {
+  background-image: url('../img/answers/Q2_0.jpg');
+}
+.answers.answers_Q2 .ans1 .image {
+  background-image: url('../img/answers/Q2_1.jpg');
+}
+.answers.answers_Q2 .ans2 .image {
+  background-image: url('../img/answers/Q2_2.jpg');
+}
+.answers.answers_Q3 .ans0 .image {
+  background-image: url('../img/answers/Q3_0.jpg');
+}
+.answers.answers_Q3 .ans1 .image {
+  background-image: url('../img/answers/Q3_1.jpg');
+}
+.answers.answers_Q3 .ans2 .image {
+  background-image: url('../img/answers/Q3_2.jpg');
+}
+.answers.answers_Q4 .ans0 .image {
+  background-image: url('../img/answers/Q4_0.jpg');
+}
+.answers.answers_Q4 .ans1 .image {
+  background-image: url('../img/answers/Q4_1.jpg');
+}
+.answers.answers_Q4 .ans2 .image {
+  background-image: url('../img/answers/Q4_2.jpg');
+}
+.answers.answers_Q5 .ans0 .image {
+  background-image: url('../img/answers/Q5_0.jpg');
+}
+.answers.answers_Q5 .ans1 .image {
+  background-image: url('../img/answers/Q5_1.jpg');
+}
+.answers.answers_Q5 .ans2 .image {
+  background-image: url('../img/answers/Q5_2.jpg');
+}
+.answers.answers_Q6 .ans0 .image {
+  background-image: url('../img/answers/Q6_0.jpg');
+}
+.answers.answers_Q6 .ans1 .image {
+  background-image: url('../img/answers/Q6_1.jpg');
+}
+.answers.answers_Q6 .ans2 .image {
+  background-image: url('../img/answers/Q6_2.jpg');
+}
+.answers.answers_Q7 .ans0 .image {
+  background-image: url('../img/answers/Q7_0.jpg');
+}
+.answers.answers_Q7 .ans1 .image {
+  background-image: url('../img/answers/Q7_1.jpg');
+}
+.answers.answers_Q7 .ans2 .image {
+  background-image: url('../img/answers/Q7_2.jpg');
+}
+.answers.answers_Q8 .ans0 .image {
+  background-image: url('../img/answers/Q8_0.jpg');
+}
+.answers.answers_Q8 .ans1 .image {
+  background-image: url('../img/answers/Q8_1.jpg');
+}
+.answers.answers_Q8 .ans2 .image {
+  background-image: url('../img/answers/Q8_2.jpg');
+}
+.choice {
+  background-image: url('../img/bg_answer.png');
+  width: 720px;
+  height: 778px;
+  background-size: cover;
+  margin: 0 auto;
+  position: relative;
+}
+.choice span {
+  float: left;
+  width: 580px;
+  margin: 35px 0 0 70px;
+  font-size: 35px;
+  text-align: center;
+  line-height: 1.1;
+}
+.choice.incorrect .points {
+  background-image: url('../img/points_remove.png');
+}
+.choice.correct .points {
+  background-image: url('../img/points_add.png');
+}
+.choice .points {
+  width: 430px;
+  height: 113px;
+  background-repeat: no-repeat;
+  background-size: cover;
+  position: absolute;
+  left: 145px;
+  top: 415px;
+}
+.choice .image {
+  width: 620px;
+  height: 462px;
+  background-size: cover;
+  background-repeat: no-repeat;
+  float: left;
+  margin: 50px 0 0 50px;
+}
+.choice .image.Q_0.ans0 {
+  background-image: url('../img/choice/Q0_0.jpg');
+}
+.choice .image.Q_0.ans1 {
+  background-image: url('../img/choice/Q0_1.jpg');
+}
+.choice .image.Q_0.ans2 {
+  background-image: url('../img/choice/Q0_2.jpg');
+}
+.choice .image.Q_1.ans0 {
+  background-image: url('../img/choice/Q1_0.jpg');
+}
+.choice .image.Q_1.ans1 {
+  background-image: url('../img/choice/Q1_1.jpg');
+}
+.choice .image.Q_1.ans2 {
+  background-image: url('../img/choice/Q1_2.jpg');
+}
+.choice .image.Q_2.ans0 {
+  background-image: url('../img/choice/Q2_0.jpg');
+}
+.choice .image.Q_2.ans1 {
+  background-image: url('../img/choice/Q2_1.jpg');
+}
+.choice .image.Q_2.ans2 {
+  background-image: url('../img/choice/Q2_2.jpg');
+}
+.choice .image.Q_3.ans0 {
+  background-image: url('../img/choice/Q3_0.jpg');
+}
+.choice .image.Q_3.ans1 {
+  background-image: url('../img/choice/Q3_1.jpg');
+}
+.choice .image.Q_3.ans2 {
+  background-image: url('../img/choice/Q3_2.jpg');
+}
+.choice .image.Q_4.ans0 {
+  background-image: url('../img/choice/Q4_0.jpg');
+}
+.choice .image.Q_4.ans1 {
+  background-image: url('../img/choice/Q4_1.jpg');
+}
+.choice .image.Q_4.ans2 {
+  background-image: url('../img/choice/Q4_2.jpg');
+}
+.choice .image.Q_5.ans0 {
+  background-image: url('../img/choice/Q5_0.jpg');
+}
+.choice .image.Q_5.ans1 {
+  background-image: url('../img/choice/Q5_1.jpg');
+}
+.choice .image.Q_5.ans2 {
+  background-image: url('../img/choice/Q5_2.jpg');
+}
+.choice .image.Q_6.ans0 {
+  background-image: url('../img/choice/Q6_0.jpg');
+}
+.choice .image.Q_6.ans1 {
+  background-image: url('../img/choice/Q6_1.jpg');
+}
+.choice .image.Q_6.ans2 {
+  background-image: url('../img/choice/Q6_2.jpg');
+}
+.choice .image.Q_7.ans0 {
+  background-image: url('../img/choice/Q7_0.jpg');
+}
+.choice .image.Q_7.ans1 {
+  background-image: url('../img/choice/Q7_1.jpg');
+}
+.choice .image.Q_7.ans2 {
+  background-image: url('../img/choice/Q7_2.jpg');
+}
+.choice .image.Q_8.ans0 {
+  background-image: url('../img/choice/Q8_0.jpg');
+}
+.choice .image.Q_8.ans1 {
+  background-image: url('../img/choice/Q8_1.jpg');
+}
+.choice .image.Q_8.ans2 {
+  background-image: url('../img/choice/Q8_2.jpg');
+}
+#next {
+  position: absolute;
+  right: 30px;
+  bottom: 80px;
+}
+#next img {
+  width: 100%;
+}
+#restart {
+  position: absolute;
+  left: 30px;
+  bottom: 0;
+}
+#replay {
+  position: absolute;
+  right: 10%;
+  top: 55%;
+}
+#replay img {
+  width: 80%;
+}
+#results {
+  width: 100%;
+  height: 100%;
+  float: left;
+  position: absolute;
+  background-image: url('../img/background/overlay.png');
+  background-repeat: no-repeat;
+  background-size: cover;
+}
+#results .container {
+  width: 1200px;
+  height: 500px;
+  margin: 150px auto;
+  background-image: url('../img/bg_end.png');
+  background-repeat: no-repeat;
+}
+#results .result-img {
+  float: left;
+  margin: 80px 0 0 20px;
+}
+#results p {
+  margin-bottom: 0;
+  font-size: 32px;
+  float: right;
+  width: 640px;
+  padding: 0 10px;
+  margin-right: 30px;
+}
+#results .title {
+  color: #721400;
+  font-family: 'AGBkStencil', sans-serif;
+  font-weight: normal;
+  font-size: 70px;
+  margin-bottom: 0;
+}
+.coins {
+  width: 300px;
+  height: 50px;
+  position: absolute;
+  top: 40px;
+  left: 20px;
+}
+.coins .coin {
+  float: left;
+}
+#background {
+  position: absolute;
+  z-index: 0;
+  width: 100%;
+  height: 100%;
+  overflow: hidden;
+}
+#background .landscape {
+  width: 100%;
+  position: absolute;
+  bottom: 0;
+}
+#background .landscape-intro {
+  width: 100%;
+  position: absolute;
+  bottom: 0;
+}
+#background .mountains {
+  width: 60%;
+  position: absolute;
+  right: 0;
+  bottom: 315px;
+}
+#background .road {
+  position: absolute;
+  bottom: 0;
+  width: 100%;
+}
+#background .sky {
+  max-height: 510px;
+  overflow: hidden;
+}
+#background .moon {
+  position: absolute;
+  bottom: 280px;
+  left: 0;
+}
+#background .farm {
+  position: absolute;
+  bottom: 450px;
+  left: 20px;
+}
+#background .farm .base {
+  position: absolute;
+  width: 100%;
+  z-index: 2;
+}
+#background .farm .wheel {
+  position: absolute;
+  top: -60px;
+  left: 446px;
+}
+#background .farm .smoke {
+  position: absolute;
+  top: -10px;
+  left: 318px;
+  z-index: 1;
+}
+#background .farm .truck {
+  position: absolute;
+  top: -10px;
+  left: 318px;
+  z-index: 300;
+}
+#background .farm .items {
+  position: absolute;
+  z-index: 200;
+}
+#background .farm .items div {
+  position: absolute;
+}
+#background .farm .items div.chicken-shed {
+  z-index: 210;
+}
+#background .farm .items div.fertilizer {
+  z-index: 220;
+}
+#background .farm .items div.silo {
+  z-index: 230;
+}
+#background .farm .items div.feed {
+  z-index: 240;
+}
+#background .farm .items div.dog-house {
+  z-index: 250;
+}
+#background .farm .items div.fence {
+  z-index: 260;
+}
+#background .farm .items div.automatic-feeder {
+  z-index: 270;
+}
+#background .farm .items div.tools {
+  z-index: 280;
+}
+#background .farm .items div.tractor {
+  z-index: 301;
+}

@@ -1,0 +1,19 @@
+#AllofUs: openFrameworks addons#
+
+##Summary##
+
+Collection of openFrameworks addons and helpers
+
+Built using openFrameworks 0071.
+
+##Local Dev##
+Create a new directory under addons in your oF project and pull this repo into it. Add directories to your project accordingly.
+
+
+##Dependencies##
+
+-	[openframeworks 0071](http://www.openframeworks.cc/download/)
+
+##Authors##
+Created by XXX-XXX-XXX  // private email
+

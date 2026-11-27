@@ -1,0 +1,135 @@
+<Widget>
+    <Kind>4</Kind>
+    <Name>ttsize</Name>
+    <Value>25.999992371</Value>
+</Widget>
+<Widget>
+    <Kind>4</Kind>
+    <Name>ttlineht</Name>
+    <Value>22.979999542</Value>
+</Widget>
+<Widget>
+    <Kind>4</Kind>
+    <Name>ttletspc</Name>
+    <Value>1.000000000</Value>
+</Widget>
+<Widget>
+    <Kind>4</Kind>
+    <Name>tdsize</Name>
+    <Value>15.999993324</Value>
+</Widget>
+<Widget>
+    <Kind>4</Kind>
+    <Name>tdlineht</Name>
+    <Value>22.879999161</Value>
+</Widget>
+<Widget>
+    <Kind>4</Kind>
+    <Name>tdletspc</Name>
+    <Value>1.000000000</Value>
+</Widget>
+<Widget>
+    <Kind>2</Kind>
+    <Name>tdebug</Name>
+    <Value>0</Value>
+</Widget>
+<Widget>
+    <Kind>4</Kind>
+    <Name>tsize</Name>
+    <Value>25.999992371</Value>
+</Widget>
+<Widget>
+    <Kind>4</Kind>
+    <Name>tlineht</Name>
+    <Value>40.000129700</Value>
+</Widget>
+<Widget>
+    <Kind>4</Kind>
+    <Name>tletspc</Name>
+    <Value>1.000000000</Value>
+</Widget>
+<Widget>
+    <Kind>4</Kind>
+    <Name>tmaxw</Name>
+    <Value>1000.000000000</Value>
+</Widget>
+<Widget>
+    <Kind>4</Kind>
+    <Name>tpadv</Name>
+    <Value>20.000000000</Value>
+</Widget>
+<Widget>
+    <Kind>4</Kind>
+    <Name>tpadh</Name>
+    <Value>20.000000000</Value>
+</Widget>
+<Widget>
+    <Kind>2</Kind>
+    <Name>bdebug</Name>
+    <Value>0</Value>
+</Widget>
+<Widget>
+    <Kind>4</Kind>
+    <Name>bsize</Name>
+    <Value>14.999995232</Value>
+</Widget>
+<Widget>
+    <Kind>4</Kind>
+    <Name>blineht</Name>
+    <Value>22.999973297</Value>
+</Widget>
+<Widget>
+    <Kind>4</Kind>
+    <Name>bletspc</Name>
+    <Value>0.980000019</Value>
+</Widget>
+<Widget>
+    <Kind>4</Kind>
+    <Name>bmaxw</Name>
+    <Value>514.000000000</Value>
+</Widget>
+<Widget>
+    <Kind>4</Kind>
+    <Name>bpadv</Name>
+    <Value>20.000000000</Value>
+</Widget>
+<Widget>
+    <Kind>4</Kind>
+    <Name>bpadh</Name>
+    <Value>20.000000000</Value>
+</Widget>
+<Widget>
+    <Kind>4</Kind>
+    <Name>blsize</Name>
+    <Value>11.999998093</Value>
+</Widget>
+<Widget>
+    <Kind>4</Kind>
+    <Name>bllineht</Name>
+    <Value>22.879999161</Value>
+</Widget>
+<Widget>
+    <Kind>4</Kind>
+    <Name>blletspc</Name>
+    <Value>1.000000000</Value>
+</Widget>
+<Widget>
+    <Kind>4</Kind>
+    <Name>stsize</Name>
+    <Value>14.999999046</Value>
+</Widget>
+<Widget>
+    <Kind>4</Kind>
+    <Name>stlineht</Name>
+    <Value>20.039978027</Value>
+</Widget>
+<Widget>
+    <Kind>4</Kind>
+    <Name>stpadv</Name>
+    <Value>10.000000000</Value>
+</Widget>
+<Widget>
+    <Kind>4</Kind>
+    <Name>stpadh</Name>
+    <Value>10.000000000</Value>
+</Widget>

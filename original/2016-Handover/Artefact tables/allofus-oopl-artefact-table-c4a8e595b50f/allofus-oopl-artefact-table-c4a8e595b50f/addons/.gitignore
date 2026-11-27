@@ -1,0 +1,24 @@
+#ignore all core addons as we don't want to track these
+ofAddons.h
+.project
+ofx3DModelLoader
+ofxAccelerometer
+ofxDirList
+ofxiPhone
+ofxMultiTouch
+ofxNetwork
+ofxOpenCv
+ofxOsc
+ofxThread
+ofxVectorGraphics
+ofxVectorMath
+ofxXmlSettings
+ofxAndroid
+ofxAndroid/ofAndroidLib/bin
+ofxAndroid/ofAndroidLib/gen
+ofxAssimpModelLoader
+ofxGui
+ofxThreadedImageLoader
+ofxSvg
+
+!.gitignore

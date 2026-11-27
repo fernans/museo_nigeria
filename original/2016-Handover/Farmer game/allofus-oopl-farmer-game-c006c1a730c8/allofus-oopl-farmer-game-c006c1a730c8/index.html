@@ -1,0 +1,77 @@
+<!DOCTYPE html> 
+<html> 
+	<head> 
+		<title>The Farm Game</title> 
+		<meta name="viewport" content="width=device-width, initial-scale=1" charset="utf-8">
+		<script type="text/javascript" src="js/lib/jquery.min.js"></script>
+		<script type="text/javascript" src="js/lib/greensock/TweenMax.min.js"></script>
+		<script type="text/javascript" src="js/Sky.js"></script>
+		<script type="text/javascript" src="js/Farm.js"></script>
+		<script type="text/javascript" src="js/Score.js"></script>
+		<script type="text/javascript" src="js/TweenManager.js"></script>
+		<script type="text/javascript" src="js/app.js"></script>
+
+		<link href="css/styles.css" media="screen" rel="stylesheet" type="text/css" />
+	</head>
+	<body>
+		<section id="background">
+			<div class="sky"></div>
+			<img class="moon" src="img/background/moon.png" />
+			<img class="mountains" src="img/background/mountains.png" />
+			<img class="landscape-intro" src="img/background/landscape-intro.png" />
+			<img class="landscape" src="img/background/landscape.png" />
+			<img class="road" src="img/background/road.png" />
+			<div class="farm">
+				<img src="img/farm/smoke.png" class="smoke" />
+				<img src="img/farm/farm-base.png" class="base" />
+				<img src="img/farm/wheel.png" class="wheel" />
+				<img src="img/farm/truck.png" class="truck" />
+				<div class="items"></div>
+			</div>
+		</section>		
+		<section id="intro">
+			<div class="sign">
+				<img src="img/intro-sign.png" class="pannel" />
+				<div id="play"><img src="img/play.png" alt="Play!" /></div>
+			</div>
+		</section>
+		<section id="rules">
+			<div class="sign">
+				<img src="img/rules.png" class="pannel" />
+				<div id="continue"><img src="img/continue.png" alt="Continue" /></div>
+			</div>
+		</section>
+		<section id="userScore">
+			<img src="img/currency.png" class="currency" />
+			<div class="score">400000</div>
+			<div class="coins"></div>
+		</section>
+		<section id="questionCount"><p></p><span>Questions</span></section>
+
+		<section id="questionContainer">
+			<div id="question">
+				<p class="title">Question</p>
+				<p class="question"></p>
+			</div>
+			<div class="answers"></div>
+			<div class="choice">
+				<div class="image"></div>
+				<span></span>
+				<div class="points"></div>
+			</div>
+			<div id="restart"><img src="img/restart.png" alt="Start Again" /></div>
+			<div id="next"><img src="img/continue.png" alt="Continue" /></div>
+		</section>
+
+		<section id="results">
+			<div class="container">
+				<img class="result-img" />
+				<p class="title"></p>
+				<p class="subtitle"></p>
+				<p class="score">Final score: <span class="userScore"></span> Naira.</p>
+				<p class="caption"></p>
+			</div>
+			<div id="replay"><img src="img/again.png" alt="Play Again" /></div> 
+		</section>
+	</body>
+</html>	

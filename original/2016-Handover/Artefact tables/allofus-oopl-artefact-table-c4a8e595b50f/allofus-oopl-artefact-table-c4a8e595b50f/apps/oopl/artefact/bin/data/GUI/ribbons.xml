@@ -1,0 +1,115 @@
+<Widget>
+    <Kind>17</Kind>
+    <Name>sin</Name>
+    <Value>0</Value>
+</Widget>
+<Widget>
+    <Kind>17</Kind>
+    <Name>noise</Name>
+    <Value>0</Value>
+</Widget>
+<Widget>
+    <Kind>17</Kind>
+    <Name>coreographed noise</Name>
+    <Value>1</Value>
+</Widget>
+<Widget>
+    <Kind>17</Kind>
+    <Name>static</Name>
+    <Value>0</Value>
+</Widget>
+<Widget>
+    <Kind>17</Kind>
+    <Name>animate</Name>
+    <Value>0</Value>
+</Widget>
+<Widget>
+    <Kind>4</Kind>
+    <Name>wigFreq</Name>
+    <Value>0.100000001</Value>
+</Widget>
+<Widget>
+    <Kind>4</Kind>
+    <Name>wigAmp</Name>
+    <Value>1.000000000</Value>
+</Widget>
+<Widget>
+    <Kind>4</Kind>
+    <Name>groupFreqX</Name>
+    <Value>0.127857149</Value>
+</Widget>
+<Widget>
+    <Kind>4</Kind>
+    <Name>groupFreqY</Name>
+    <Value>0.117857151</Value>
+</Widget>
+<Widget>
+    <Kind>4</Kind>
+    <Name>groupFreqZ</Name>
+    <Value>0.093750000</Value>
+</Widget>
+<Widget>
+    <Kind>4</Kind>
+    <Name>groupAmpX</Name>
+    <Value>800.000000000</Value>
+</Widget>
+<Widget>
+    <Kind>4</Kind>
+    <Name>groupAmpY</Name>
+    <Value>200.000000000</Value>
+</Widget>
+<Widget>
+    <Kind>4</Kind>
+    <Name>groupAmpZ</Name>
+    <Value>260.000000000</Value>
+</Widget>
+<Widget>
+    <Kind>4</Kind>
+    <Name>1length</Name>
+    <Value>113.312500000</Value>
+</Widget>
+<Widget>
+    <Kind>4</Kind>
+    <Name>1thick</Name>
+    <Value>20.000000000</Value>
+</Widget>
+<Widget>
+    <Kind>4</Kind>
+    <Name>2length</Name>
+    <Value>132.031250000</Value>
+</Widget>
+<Widget>
+    <Kind>4</Kind>
+    <Name>2thick</Name>
+    <Value>20.000000000</Value>
+</Widget>
+<Widget>
+    <Kind>4</Kind>
+    <Name>3length</Name>
+    <Value>156.989578247</Value>
+</Widget>
+<Widget>
+    <Kind>4</Kind>
+    <Name>3thick</Name>
+    <Value>20.000000000</Value>
+</Widget>
+<Widget>
+    <Kind>4</Kind>
+    <Name>4length</Name>
+    <Value>107.072914124</Value>
+</Widget>
+<Widget>
+    <Kind>4</Kind>
+    <Name>4thick</Name>
+    <Value>20.000000000</Value>
+</Widget>
+<Widget>
+    <Kind>4</Kind>
+    <Name>5length</Name>
+    <Value>120.800003052</Value>
+</Widget>
+<Widget>
+    <Kind>4</Kind>
+    <Name>5thick</Name>
+    <Value>20.000000000</Value>
+</Widget>

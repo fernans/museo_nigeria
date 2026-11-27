@@ -1,0 +1,19 @@
+#AllofUs: OOPL Artefact Table#
+
+##Summary##
+
+Part of the OOPL project. Key stories brought to life through an animated sequence on a touch screen
+Built using openFrameworks 0073.
+
+##Local Dev##
+Download openframeworks 0073 and extract it into the root of your local repo.
+
+Content media is stored outside of the repo. Download media.zip from the repo downloads and unpack it into bin/data/content. 
+
+##Dependencies##
+
+- [Microsoft Visual Studio Express 2012 for Windows Desktop](http://www.microsoft.com/en-gb/download/details.aspx?id=34673)
+- [openframeworks 0073](http://www.openframeworks.cc/download/)
+
+##Authors##
+Created by XXX-XXX-XXX  // private email

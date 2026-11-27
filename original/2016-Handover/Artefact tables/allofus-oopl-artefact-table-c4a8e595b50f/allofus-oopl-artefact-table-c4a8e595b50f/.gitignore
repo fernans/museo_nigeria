@@ -1,0 +1,86 @@
+# project specific
+
+# ignore core oF files that we dont want to track
+libs/*
+other/*
+scripts/*
+examples/*
+projectGenerator/*
+addons/ofxKinect/*
+
+
+# OF-specific ignore patterns
+
+openFrameworks.a
+openFrameworksDebug.a
+openFrameworksUniversal.a
+
+# Some general ignore patterns
+
+build/
+obj/
+*.o
+Debug*/
+Release*/
+*.mode*
+*.app/
+*.pyc
+
+# IDE-specific ignore patterns
+
+#XCode
+*.pbxuser
+*.perspective
+*.perspectivev3
+*.mode1v3
+*.mode2v3
+#XCode 4
+xcuserdata
+*.xcworkspace
+
+#Visual Studio
+*.user
+*.aps
+*.pch
+*.vspscc
+*.vssscc
+*_i.c
+*_p.c
+*.ncb
+*.suo
+*.tlb
+*.tlh
+*.bak
+*.ilk
+*.log
+#*.lib
+*.sbr
+*.sdf
+*.opensdf
+*.unsuccessfulbuild
+*.exp
+*.pdb
+ipch/
+.DS_Store
+#*.dll
+*.exe
+*.lib
+*.dll
+
+
+# OS-specific ignore patterns
+
+#OSX
+.DS_Store
+*.swp
+*~.nib
+# Thumbnails
+._*
+
+#Windows
+# Windows image file caches
+Thumbs.db
+# Folder config file
+Desktop.ini
+apps/oopl/artefact/bin/data/scripts/sync/aou/log.txt
+apps/oopl/artefact/bin/data/content/media/xml files/

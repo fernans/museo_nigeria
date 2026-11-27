@@ -1,0 +1,199 @@
+<!--
+XML content for the artefact table:
+"A Call To Service"
+-->
+<content>
+	<title><![CDATA[Called to Service]]></title>
+	<date><![CDATA[(1976-1979)]]></date>
+	<slideshows>
+		<slideshow mediapath="A Call To Service/Food/">
+			<title><![CDATA[Feeding the Nation]]></title>
+			<body><![CDATA[As Nigeria’s new Head of State, Obasanjo set about tackling the decline in agriculture caused by the civil war. In 1976 he launched Operation Feed the Nation.]]></body>
+			<buttonLabel><![CDATA[Feeding the Nation]]></buttonLabel>
+			<colour><![CDATA[0x21a99c]]></colour>
+			<chapter>
+				<title><![CDATA[Operation Feed the Nation]]></title>
+				<image src="Agricultural decline/A1198landing.jpg" />
+				<slide type="image">
+					<title><![CDATA[Operation Feed the Nation]]></title>
+					<subtitle><![CDATA[]]></subtitle>
+					<keydates><![CDATA[]]></keydates>
+					<body><![CDATA[When Obasanjo took office in 1976, Nigerian agriculture was in decline. He responded by launching Operation Feed the Nation.]]></body>
+					<caption><![CDATA[Obasanjo sets an example by cultivating his own small farm at Dodan Barracks.]]></caption>
+					<image src="Agricultural decline/A1198.jpg" />
+				</slide>
+				<slide type="image">
+					<title><![CDATA[Operation Feed the Nation]]></title>
+					<subtitle><![CDATA[]]></subtitle>
+					<keydates><![CDATA[]]></keydates>
+					<body><![CDATA[Operation Feed the Nation encouraged all Nigerian citizens to participate in food production, not just farmers.]]></body>
+					<caption><![CDATA[Obasanjo applies fertiliser to the soil.]]></caption>
+					<image src="Agricultural decline/A1199.jpg" />
+				</slide>
+			</chapter>
+		</slideshow>
+		<slideshow mediapath="A Call To Service/Democracy/">
+			<title><![CDATA[Democracy]]></title>
+			<body><![CDATA[During his three years as military Head of State, Obasanjo remained committed to re-establishing democracy in Nigeria, which he achieved in 1979.]]></body>
+			<buttonLabel><![CDATA[Democracy]]></buttonLabel>
+			<colour><![CDATA[0xc0b61d]]></colour>
+			<chapter>
+				<title><![CDATA[Working towards Democracy]]></title>
+				<image src="OO in Office/A278landing.jpg" />
+				<slide type="image">
+					<title><![CDATA[Working towards Democracy]]></title>
+					<body><![CDATA[After Murtala Muhammed was assassinated in 1976, his Chief of Staff Obasanjo became Head of State.]]></body>
+					<caption><![CDATA[Article in the Sunday Times, 15 February 1976.]]></caption>
+					<image src="OO in Office/G322.jpg" />
+				</slide>
+				<slide type="image">
+					<title><![CDATA[Working towards Democracy]]></title>
+					<body><![CDATA[Murtala Muhammed and Obasanjo shared a commitment to restoring Nigerian democracy, which Obasanjo continued after Muhammed’s death.]]></body>
+					<caption><![CDATA[Obasanjo at work as Head of State.]]></caption>
+					<image src="OO in Office/A278.jpg" />
+				</slide>
+				<slide type="video">
+					<title><![CDATA[Working towards Democracy]]></title>
+					<body><![CDATA[As military Head of State, Obasanjo oversaw the creation of a new democratic constitution for Nigeria, which was completed in 1979.]]></body>
+					<caption><![CDATA[The draft democratic constitution is presented to Obasanjo.]]></caption>
+					<image src="OO in Office/videoimage.jpg" />
+					<video src="OO in Office/DVD16091976.mp4" />
+				</slide>
+			</chapter>
+			<chapter>
+				<title><![CDATA[A Peaceful Transition]]></title>
+				<image src="Transition to Democracy/A784landing.jpg" />
+				<slide type="video">
+					<title><![CDATA[A Peaceful Transition]]></title>
+					<body><![CDATA[In the summer or 1979, Nigerians voted in a series of five elections to choose regional representatives and a new President.]]></body>
+					<caption><![CDATA[Nigerians vote in the 1979 elections, including Obasanjo.]]></caption>
+					<image src="Transition to Democracy/videoimage11071979.jpg" />
+					<video src="Transition to Democracy/newDVD11071979andDVD12081979.mp4" />
+				</slide>
+				<slide type="video">
+					<title><![CDATA[A Peaceful Transition]]></title>
+					<body><![CDATA[Alhaji Shehu Shagari becomes Nigeria’s first civilian President after 13 years of military rule.]]></body>
+					<caption><![CDATA[Alhaji Shehu Shagari is sworn in as President, October 1979.]]></caption>
+					<image src="Transition to Democracy/videoimageITN-181759.jpg" />
+					<video src="Transition to Democracy/newITN-181759.mp4" />
+				</slide>
+				<slide type="image">
+					<title><![CDATA[A Peaceful Transition]]></title>
+					<body><![CDATA[Obasanjo was the first African military Head of State to hand over power peacefully to a democratically elected President.]]></body>
+					<caption><![CDATA[Obasanjo hands over as Head of State to President Shagari, October 1979.]]></caption>
+					<image src="Transition to Democracy/A784.jpg" />
+				</slide>
+			</chapter>
+		</slideshow>
+		<slideshow mediapath="A Call To Service/Employment/">
+			<title><![CDATA[Employment]]></title>
+			<body><![CDATA[After the damage inflicted by civil war, Obasanjo embraced the challenges of regenerating Nigerian industry and transport.]]></body>
+			<buttonLabel><![CDATA[Employment]]></buttonLabel>
+			<colour><![CDATA[0xe87542]]></colour>
+			<chapter>
+				<title><![CDATA[Obasanjo’s Economic Vision]]></title>
+				<image src="Obasanjo's economic vision/videoimage1DVD22081977landing.jpg" />
+				<slide type="video">
+					<title><![CDATA[Obasanjo's Economic Vision]]></title>
+					<body><![CDATA[Obasanjo’s economic vision included high levels of state investment. The key areas were heavy industry and infrastructure.]]></body>
+					<caption><![CDATA[Obasanjo gives a speech on economic independence, 1977.]]></caption>
+					<image src="Obasanjo's economic vision/videoimage1DVD22081977.jpg" />
+					<video src="Obasanjo's economic vision/DVD22081977.mp4" />
+				</slide>	
+			</chapter>
+			<chapter>
+				<title><![CDATA[Oil and Politics]]></title>
+				<image src="Heavy Industry/ARBPBClanding.jpg" />
+				<slide type="image">
+					<title><![CDATA[Oil and Politics]]></title>
+					<body><![CDATA[Obasanjo nationalised British Petroleum (BP) operations in Nigeria. This action put pressure on Britain to change its support for white rule in Rhodesia.]]></body>
+					<caption><![CDATA[A BP petrol station in Nigeria.]]></caption>
+					<image src="Heavy Industry/ARBPBC.jpg" />
+				</slide>
+			</chapter>	
+			<chapter>
+				<title><![CDATA[Investing in Industry]]></title>
+				<image src="Heavy Industry/videoimagelanding.jpg" />
+				<slide type="video">
+					<title><![CDATA[Investing in Industry]]></title>
+					<body><![CDATA[Oil revenues funded the wider industrial development that was crucial to the modernisation of Nigeria's economy.]]></body>
+					<caption><![CDATA[Obasanjo commissions a new oil refinery in Warri, 1976.]]></caption>
+					<image src="Heavy Industry/videoimage.jpg" />
+					<video src="Heavy Industry/VTS_15_1.mp4" />
+				</slide>
+			</chapter>
+			<chapter>
+				<title><![CDATA[Improving Transport]]></title>
+				<image src="Transport Infrastructure/A1207landing.jpg" />
+				<slide type="image">
+					<title><![CDATA[Improving Transport]]></title>
+					<body><![CDATA[Obasanjo re-established and expanded Nigeria’s air links with the construction of Murtala Muhammed International Airport, Lagos.]]></body>
+					<caption><![CDATA[Obasanjo opens Murtala Muhammed International Airport, March 1979.]]></caption>
+					<image src="Transport Infrastructure/A1207.jpg" />
+				</slide>
+				<slide type="video">
+					<title><![CDATA[Improving Transport]]></title>
+					<body><![CDATA[Major transport projects such as the Lagos–Ibadan Highway and investment in vehicle production created thousands of jobs.]]></body>
+					<caption><![CDATA[Obasanjo attends the opening of Leyland Nigeria commercial vehicle assembly plant, March 1979.]]></caption>
+					<image src="Transport Infrastructure/videoimage.jpg" />
+					<video src="Transport Infrastructure/DVD13031979.mp4" />
+				</slide>
+			</chapter>
+		</slideshow>
+		<slideshow mediapath="A Call To Service/African Unity/">
+			<title><![CDATA[African Unity]]></title>
+			<body><![CDATA[Obasanjo’s leadership was marked by an unwavering commitment to ending colonialism in Southern Africa and the abolition of apartheid.]]></body>
+			<buttonLabel><![CDATA[Liberating Southern Africa]]></buttonLabel>
+			<colour><![CDATA[0x3c99c5]]></colour>
+			<chapter>
+				<title><![CDATA[Liberating South Africa]]></title>
+				<image src="Liberating South Africa/videoimagelanding.jpg" />
+				<slide type="video">
+					<title><![CDATA[Liberating South Africa]]></title>
+					<body><![CDATA[’We believed that whatever weapon we had at our disposal on the liberation of Africa must be rolled out at full steam.’]]></body>
+					<caption><![CDATA[Obasanjo speaks at the United Nations anti-apartheid conference in Lagos, August 1977.]]></caption>
+					<image src="Liberating South Africa/videoimage.jpg" />
+					<video src="Liberating South Africa/DVD22091977_2.mp4" />
+				</slide>
+				<slide type="image">
+					<title><![CDATA[Liberating South Africa]]></title>
+					<body><![CDATA[Obasanjo was a forceful opponent of apartheid, as can be seen in his letter to the British Prime Minister after a meeting in London.]]></body>
+					<caption><![CDATA[Open letter from Obasanjo to British Prime Minister Margaret Thatcher.]]></caption>
+					<image src="Liberating South Africa/A616 copy.jpg" />
+				</slide>
+			</chapter>
+			<chapter>
+				<title><![CDATA[Celebrating African Culture]]></title>
+				<image src="FESTAC/A1187landing.jpg" />
+				<slide type="image">
+					<title><![CDATA[Celebrating African Culture]]></title>
+					<body><![CDATA[In 1977 Nigeria hosted the second World Black and African Festival of Arts and Culture (FESTAC ’77).]]></body>
+					<caption><![CDATA[Poster for FESTAC ’77.]]></caption>
+					<image src="FESTAC/A904.jpg" />
+				</slide>
+				<slide type="image">
+					<title><![CDATA[Celebrating African Culture]]></title>
+					<body><![CDATA[FESTAC ’77 brought performers, musicians, writers and thinkers from across Africa and the world to Lagos.]]></body>
+					<caption><![CDATA[Obasanjo speaks at the official opening of FESTAC ’77.]]></caption>
+					<image src="FESTAC/A1187.jpg" />
+				</slide>
+				<slide type="video">
+					<title><![CDATA[Celebrating African Culture]]></title>
+					<body><![CDATA[Obasanjo said that FESTAC ’77 ‘symbolises the political awareness and unity of African and Black peoples the world over.’]]></body>
+					<caption><![CDATA[The opening ceremony of FESTAC, Lagos, January 1977.]]></caption>
+					<image src="FESTAC/videoimage.jpg" />
+					<video src="FESTAC/DVD1710977 - FESTEC opening ceremony.mp4" />
+				</slide>
+			</chapter>
+			<chapter>
+				<title><![CDATA[Ending Colonialism]]></title>
+				<image src="OO's involvment with the liberation movements/PA-14115915landing.jpg" />
+				<slide type="image">
+					<title><![CDATA[Ending Colonialism]]></title>
+					<body><![CDATA[Obasanjo was closely involved in the liberation struggle in Rhodesia (now Zimbabwe). He strove to bring different factions to the negotiating table.]]></body>
+					<caption><![CDATA[Joshua Nkomo (right) and Robert Mugabe (second from left) at a news conference on the future of Zimbabwe, 1976.]]></caption>
+					<image src="OO's involvment with the liberation movements/PA-14115915.jpg" />
+			</chapter>		
+		</slideshow>	
+	</slideshows>
+</content>		

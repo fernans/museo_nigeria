@@ -1,0 +1,166 @@
+<!--
+XML content for the artefact table:
+"From Farm To Prison"
+-->
+<content>
+	<title><![CDATA[Farmer, Statesman, Prisoner]]></title>
+	<date><![CDATA[(1980-1998)]]></date>
+	<slideshows>
+		<slideshow mediapath="From Farm to Prison/Food/">
+			<title><![CDATA[Feeding the Nation]]></title>
+			<body><![CDATA[Obasanjo’s career had taken him from a small farming village to the highest political office. Now he returned to the land, making a successful business of his farm in Ota.]]></body>
+			<buttonLabel><![CDATA[Feeding the Nation]]></buttonLabel>
+			<colour><![CDATA[0x21a99c]]></colour>
+			<chapter>
+				<title><![CDATA[The Farm at Ota]]></title>
+				<image src="The Farm at Ota and its ethos/A533landing.jpg" />
+				<slide type="image">
+					<title><![CDATA[The Farm at Ota]]></title>
+					<subtitle><![CDATA[]]></subtitle>
+					<keydates><![CDATA[]]></keydates>
+					<body><![CDATA[After leaving office in 1979, Obasanjo began a new life as a farmer. He built a farm at Ota, Ogun state, which became his home.]]></body>
+					<caption><![CDATA[Obasanjo by the chicken pen at his farm.]]></caption>
+					<image src="The Farm at Ota and its ethos/A533.jpg" />
+				</slide>
+				<slide type="image">
+					<title><![CDATA[The Farm at Ota]]></title>
+					<subtitle><![CDATA[]]></subtitle>
+					<keydates><![CDATA[]]></keydates>
+					<body><![CDATA[Obasanjo proved himself to be both a good farmer and an effective businessman. He built up his first farm into a big business employing many people.]]></body>
+					<caption><![CDATA[Obasanjo in front of Ota Farm.]]></caption>
+					<image src="The Farm at Ota and its ethos/A537.jpg" />
+				</slide>
+			</chapter>
+		</slideshow>
+		<slideshow mediapath="From Farm to Prison/African Unity/">
+			<title><![CDATA[African Unity]]></title>
+			<body><![CDATA[During the 1980s Obasanjo’s farmhouse in Ota became a centre for political meetings and discussions. He maintained contact with international leaders.]]></body>
+			<buttonLabel><![CDATA[African Unity]]></buttonLabel>
+			<colour><![CDATA[0xc0b61d]]></colour>
+			<chapter>
+				<title><![CDATA[International Statesman]]></title>
+				<image src="OO's continuing international influence (Ota)/PA-8627352landing.jpg" />
+				<slide type="image">
+					<title><![CDATA[International Statesman]]></title>
+					<body><![CDATA[Although Obasanjo was no longer Head of State, he still had influence as an international statesmen and spokesman for Africa.]]></body>
+					<caption><![CDATA[Obasanjo with US President Bill Clinton, Washington, DC, 1986.]]></caption>
+					<image src="OO's continuing international influence (Ota)/PA-8627352.jpg" />
+				</slide>
+			</chapter>
+			<chapter>
+				<title><![CDATA[Spokesman for Africa]]></title>
+				<image src="OO's continuing international influence (Ota)/PA-8627340landing.jpg" />
+				<slide type="image">
+					<title><![CDATA[Spokesman for Africa]]></title>
+					<body><![CDATA[During the 1980s Obasanjo became increasingly involved in international efforts to address urgent African issues such as food supply and apartheid.]]></body>
+					<caption><![CDATA[Receiving the African Leadership Prize, New York, 1990.]]></caption>
+					<image src="OO's continuing international influence (Ota)/PA-8627340.jpg" />
+				</slide>
+			</chapter>
+			<chapter>
+				<title><![CDATA[Liberating South Africa]]></title>
+				<image src="Liberating South Africa/DVD1986landing.jpg" />
+				<slide type="video">
+					<title><![CDATA[Liberating South Africa]]></title>
+					<body><![CDATA[In South Africa, Obasanjo met with opposition groups and the white South African government in an attempt to negotiate an end to apartheid.]]></body>
+					<caption><![CDATA[Commonwealth leaders discuss sanctions against South Africa, where anti-apartheid protests gather momentum, 1986.]]></caption>
+					<image src="Liberating South Africa/DVD1986.jpg" />
+					<video src="Liberating South Africa/DVD1986.mp4" />
+				</slide>
+			</chapter>
+		</slideshow>
+		<slideshow mediapath="From Farm to Prison/Education/">
+			<title><![CDATA[Education]]></title>
+			<body><![CDATA[Throughout his career, Obasanjo continued to promote the value of a good education, both for the individual and for the nation.]]></body>
+			<buttonLabel><![CDATA[Education]]></buttonLabel>
+			<colour><![CDATA[0xe87542]]></colour>
+			<chapter>
+				<title><![CDATA[Founding Bells School]]></title>
+				<image src="Setting up Bells Comprehensive/A780landing.jpg" />
+				<slide type="image">
+					<title><![CDATA[Setting up Bells Comprehensive]]></title>
+					<body><![CDATA[Obasanjo founded Bells Comprehensive School in Ota, which reflects his belief that education is the basis of a thriving nation.]]></body>
+					<caption><![CDATA[Bells Comprehensive School girl students in school uniform.]]></caption>
+					<image src="Setting up Bells Comprehensive/A780.jpg" />
+
+				</slide>
+				<slide type="image">
+					<title><![CDATA[Founding Bells School]]></title>
+					<body><![CDATA[Students of Bells Comprehensive School are encouraged to play an active role in society. The school’s motto is ‘Learn. Live. Lead.’]]></body>
+					<caption><![CDATA[Obasanjo with students at Bells Comprehensive School.]]></caption>
+					<image src="Setting up Bells Comprehensive/A1422.jpg" />
+
+				</slide>		
+			</chapter>
+		</slideshow>
+		<slideshow mediapath="From Farm to Prison/Democracy/">
+			<title><![CDATA[Democracy]]></title>
+			<body><![CDATA[As a champion of democracy in Africa, Obasanjo helped to set up the Africa Leadership Forum. His influence on the international stage led to him being targeted by the Nigeria’s military dictator, General Abacha.]]></body>
+			<buttonLabel><![CDATA[Democracy]]></buttonLabel>
+			<colour><![CDATA[0x3c99c5]]></colour>
+			<chapter>
+				<title><![CDATA[African Leadership Forum]]></title>
+				<image src="African Leadership Forum/G331landing.jpg" />
+				<slide type="image">
+					<title><![CDATA[African Leadership Forum]]></title>
+					<body><![CDATA[In 1988 Obasanjo founded the Africa Leadership Forum (ALF) to promote the values of good leadership in Africa and train the next generation of leaders.]]></body>
+					<caption><![CDATA['Africa Needs Strong Leaders', Nigerian Tribune, 25 October 1988.]]></caption>
+					<image src="African Leadership Forum/G331.jpg" />
+				</slide>
+				<slide type="image">
+					<title><![CDATA[African Leadership Forum]]></title>
+					<body><![CDATA[In 1998 the Africa Leadership Forum celebrated its tenth anniversary. ALF’s achievements to date included major initiatives on security, stability and development in Africa.]]></body>
+					<caption><![CDATA[Cover of Africa Leadership Forum: Commemorative Brochure, 1998.]]></caption>
+					<image src="African Leadership Forum/A620a.jpg" />
+				</slide>
+			</chapter>
+			<chapter>
+				<title><![CDATA[The United Nations]]></title>
+				<image src="Work for the UN/1RTV160591002_0landing.jpg" />
+				<slide type="video">
+					<title><![CDATA[The United Nations]]></title>
+					<body><![CDATA[Obasanjo gained the respect of international leaders, and in 1991 his name was put forward for the post of United Nations Secretary General.]]></body>
+					<caption><![CDATA[Obasanjo seeks support for his nomination as UN Secretary General, Tanzania, 1991.]]></caption>
+					<image src="Work for the UN/1RTV160591002_0.jpg" />
+					<video src="Work for the UN/RTV160591002_0 OO seeks support for UN sec gen.mov" />
+				</slide>
+				<slide type="image">
+					<title><![CDATA[The United Nations]]></title>
+					<body><![CDATA[Former West German Chancellor Helmut Schmidt was among those who wanted to see Obasanjo become the next UN Secretary General.]]></body>
+					<caption><![CDATA[Letter from Helmut Schmidt to François Mitterand, President of France, October 1987.]]></caption>
+					<image src="Work for the UN/A618both.jpg" />
+				</slide>
+			</chapter>
+			<chapter>
+				<title><![CDATA[Opposing Misrule]]></title>
+				<image src="Fighting the military dictatorship/G148landing.jpg" />
+				<slide type="video">
+					<title><![CDATA[Opposing Misrule]]></title>
+					<body><![CDATA[In September 1994 General Sani Abacha assumed absolute power in Nigeria, leading to economic crisis and human rights abuses. Obasanjo became his most prominent critic.]]></body>
+					<caption><![CDATA[Abacha’s rule leads to economic crisis, and Obasanjo speaks out against the military regime.]]></caption>
+					<image src="Fighting the military dictatorship/videoimage15121994.jpg" />
+					<video src="Fighting the military dictatorship/DVD15121994.mp4" />
+				</slide>
+				<slide type="image">
+					<title><![CDATA[Opposing Misrule]]></title>
+					<body><![CDATA[Obasanjo was regarded as ‘the only formidable force in the country that has the capacity to send the military packing’. His opposition led to his imprisonment in March 1995.]]></body>
+					<caption><![CDATA[‘Gen. Abacha Should Pack and Go’, Safari Link, March 1995.]]></caption>
+					<image src="Fighting the military dictatorship/A955b.jpg" />
+				</slide>
+				<slide type="image">
+					<title><![CDATA[Opposing Misrule]]></title>
+					<body><![CDATA[While Obasanjo was in prison, his wife, Stella, campaigned for his release and represented his views to the international community.]]></body>
+					<caption><![CDATA[Stella Obasanjo accepts the Friedrich Ebert Foundation’s Human Rights Prize on her husband’s behalf, 1996.]]></caption>
+					<image src="Fighting the military dictatorship/G148.jpg" />
+				</slide>
+				<slide type="video">
+					<title><![CDATA[Opposing Misrule]]></title>
+					<body><![CDATA[After Abacha’s sudden death in June 1998, Obasanjo and other political prisoners were released. Many looked to Obasanjo for leadership.]]></body>
+					<caption><![CDATA[Obasanjo returns home from prison. He becomes a candidate in the presidential elections.]]></caption>
+					<image src="Fighting the military dictatorship/videoimage05121998.jpg" />
+					<video src="Fighting the military dictatorship/new_DVD05121998.mp4" />
+				</slide>
+			</chapter>
+		</slideshow>
+	</slideshows>
+</content>		

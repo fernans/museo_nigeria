@@ -1,0 +1,9 @@
+[submodule "addons/ofxFTGL"]
+	path = addons/ofxFTGL
+	url = https://github.com/Flightphase/ofxFTGL
+[submodule "addons/ofxTween"]
+	path = addons/ofxTween
+	url = https://github.com/arturoc/ofxTween
+[submodule "addons/ofxUI"]
+	path = addons/ofxUI
+	url = https://github.com/outsidecontext/ofxUI
